@@ -20,6 +20,48 @@
   });
   //============================ Scroll To Top Js End ========================
 
+  // ========================= Brand Swiper Js Start =====================
+  if ($('.brand__slider').length) {
+    const brandSwiper = new Swiper('.brand__slider', {
+      loop: true,
+      slidesPerView: 3,
+      spaceBetween: 30,
+      speed: 8000,
+      autoplay: {
+        delay: 0,
+        disableOnInteraction: false,
+      },
+      breakpoints: {
+        320: {
+          spaceBetween: 40,
+          slidesPerView: 2,
+        },
+        424: {
+          spaceBetween: 40,
+          slidesPerView: 2,
+        },
+        576: {
+          spaceBetween: 40,
+          slidesPerView: 3,
+        },
+        768: {
+          spaceBetween: 50,
+          slidesPerView: 3,
+        },
+        1024: {
+          spaceBetween: 60,
+          slidesPerView: 4,
+        },
+        1499: {
+          spaceBetween: 60,
+          slidesPerView: 6,
+        },
+      },
+    });
+  }
+  // ========================= Brand Swiper Js End =====================
+
+
 
   // ========================= Header Sticky Js Start ==============
   $(window).on('scroll', function () {

@@ -4822,9 +4822,9 @@ input[type=number] {
 .banner {
     position: relative;
     z-index: 1;
-    min-height: 920px;
+    min-height: 932px;
     overflow: hidden;
-    padding-top: 200px;
+    padding-top: 240px;
 }
 
 .banner::after {
@@ -4851,6 +4851,7 @@ input[type=number] {
     height: 100%;
     width: 100%;
     object-fit: cover;
+    animation: bannerBgMove 12s ease-in-out infinite alternate;
 }
 
 .banner__title {
@@ -4984,5 +4985,39 @@ input[type=number] {
         border-color: hsl(var(--white));
     }
 }
+
+@keyframes bannerBgMove {
+    0% {
+        transform: scale(1) translateX(0);
+    }
+
+    100% {
+        transform: scale(1.08) translateX(-24px);
+    }
+}
 /* ======================  Banner Section End  ======================*/
+/* ======================  Brand Section Start  ======================*/
+.brand__area {
+    position: relative;
+    z-index: 1;
+}
+
+.slide-transition {
+    transition-timing-function: linear;
+}
+
+.brand__slider .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 767px) {
+    .brand__wrap {
+        padding: 24px;
+    }
+}
+/* ======================  Brand Section End  ======================*/
+/* ======================  About Section Start  ======================*/
+/* ======================  About Section End  ======================*/
 /*# sourceMappingURL=main.css.map */

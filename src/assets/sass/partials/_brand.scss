@@ -1,0 +1,26 @@
+/* ======================  Brand Section Start  ======================*/
+.brand__area {
+    position: relative;
+    z-index: 1;
+       
+    
+}
+
+.slide-transition {
+    transition-timing-function: linear;
+}
+
+.brand__slider .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media screen and (max-width: 767px) {
+    .brand__wrap {
+        padding: 24px;
+    }
+}
+
+/* ======================  Brand Section End  ======================*/
