@@ -3700,11 +3700,12 @@ input[type=number] {
     position: relative;
     display: block;
     width: 100%;
-    font-size: 16px;
+    font-size: 18px;
     color: hsl(var(--heading-color));
     border-bottom: 1px solid hsl(var(--black)/0.06);
     padding: 12px 0 12px 14px;
     transition: 0.3s;
+    font-weight: 500;
 }
 
 .offcanvas__area .offcanvas__main .offcanvas__menu ul li a::after {
