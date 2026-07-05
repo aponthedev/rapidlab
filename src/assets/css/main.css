@@ -271,11 +271,17 @@ span {
 }
 
 h1,
+.h1,
 h2,
+.h2,
 h3,
+.h3,
 h4,
+.h4,
 h5,
-h6 {
+.h5,
+h6,
+.h6 {
     margin: 0 0 15px 0;
     font-family: var(--heading-font);
     color: hsl(var(--heading-color));
@@ -284,37 +290,210 @@ h6 {
 
 @media screen and (max-width: 767px) {
     h1,
+.h1,
 h2,
+.h2,
 h3,
+.h3,
 h4,
+.h4,
 h5,
-h6 {
+.h5,
+h6,
+.h6 {
         margin: 0 0 10px 0;
     }
 }
 
-h1 {
-    font-size: 48px;
+h1,
+.h1 {
+    font-size: 4rem;
 }
 
-h2 {
-    font-size: 40px;
+@media screen and (max-width: 1399px) {
+    h1,
+.h1 {
+        font-size: 3.375rem;
+    }
 }
 
-h3 {
-    font-size: 30px;
+@media screen and (max-width: 1199px) {
+    h1,
+.h1 {
+        font-size: 3rem;
+    }
 }
 
-h4 {
-    font-size: 24px;
+@media screen and (max-width: 991px) {
+    h1,
+.h1 {
+        font-size: 2.625rem;
+    }
 }
 
-h5 {
-    font-size: 20px;
+@media screen and (max-width: 767px) {
+    h1,
+.h1 {
+        font-size: 2.25rem;
+    }
 }
 
-h6 {
-    font-size: 16px;
+@media screen and (max-width: 575px) {
+    h1,
+.h1 {
+        font-size: 2rem;
+    }
+}
+
+h2,
+.h2 {
+    font-size: 3rem;
+}
+
+@media screen and (max-width: 1399px) {
+    h2,
+.h2 {
+        font-size: 2.625rem;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    h2,
+.h2 {
+        font-size: 2.25rem;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    h2,
+.h2 {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    h2,
+.h2 {
+        font-size: 1.75rem;
+    }
+}
+
+h3,
+.h3 {
+    font-size: 2.5rem;
+}
+
+@media screen and (max-width: 1399px) {
+    h3,
+.h3 {
+        font-size: 2.375rem;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    h3,
+.h3 {
+        font-size: 2.25rem;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    h3,
+.h3 {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    h3,
+.h3 {
+        font-size: 1.75rem;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    h3,
+.h3 {
+        font-size: 1.5rem;
+    }
+}
+
+h4,
+.h4 {
+    font-size: 2rem;
+}
+
+@media screen and (max-width: 1399px) {
+    h4,
+.h4 {
+        font-size: 1.75rem;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    h4,
+.h4 {
+        font-size: 1.625rem;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    h4,
+.h4 {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    h4,
+.h4 {
+        font-size: 1.25rem;
+    }
+}
+
+h5,
+.h5 {
+    font-size: 1.5rem;
+}
+
+@media screen and (max-width: 1199px) {
+    h5,
+.h5 {
+        font-size: 1.375rem;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    h5,
+.h5 {
+        font-size: 1.25rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    h5,
+.h5 {
+        font-size: 1.125rem;
+    }
+}
+
+h6,
+.h6 {
+    font-size: 1.25rem;
+}
+
+@media screen and (max-width: 1199px) {
+    h6,
+.h6 {
+        font-size: 1.125rem;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    h6,
+.h6 {
+        font-size: 1rem;
+    }
 }
 
 h1 > a,
@@ -3805,7 +3984,7 @@ input[type=number] {
     display: inline-flex;
     align-items: center;
     padding: 8px 0;
-    color: hsl(var(--heading-color));
+    color: hsl(var(--white));
     font-size: 16px;
     font-weight: 400;
     transition: 0.3s;
@@ -3825,13 +4004,13 @@ input[type=number] {
     width: 0;
     height: 2px;
     border-radius: 100px;
-    background: hsl(var(--base));
+    background: hsl(var(--white));
     transform: translateX(-50%);
     transition: width 0.3s ease;
 }
 
 .header__area .header__menu ul li a:hover, .header__area .header__menu ul li a.active {
-    color: hsl(var(--base));
+    color: hsl(var(--white));
 }
 
 .header__area .header__menu ul li a:hover::after, .header__area .header__menu ul li a.active::after {
@@ -4639,4 +4818,171 @@ input[type=number] {
     }
 }
 /* ======================  Error Section End  ======================*/
+/* ======================  Banner Section Start  ======================*/
+.banner {
+    position: relative;
+    z-index: 1;
+    min-height: 920px;
+    overflow: hidden;
+    padding-top: 200px;
+}
+
+.banner::after {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    content: "";
+    z-index: -1;
+    background: linear-gradient(90deg, hsl(var(--base)) 0%, hsl(var(--base)/0) 70%);
+}
+
+.banner__bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -2;
+    height: 100%;
+    width: 100%;
+}
+
+.banner__bg img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.banner__title {
+    font-size: 80px;
+    line-height: 1;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: hsl(var(--white));
+}
+
+@media screen and (max-width: 1399px) {
+    .banner__title {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .banner__title {
+        font-size: 60px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .banner__title {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .banner__title {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .banner__title {
+        font-size: 30px;
+    }
+}
+
+.banner__title-word {
+    display: inline-block;
+    overflow: hidden;
+    width: 0;
+    max-width: max-content;
+    color: hsl(var(--white));
+    border-right: 4px solid hsl(var(--white));
+    white-space: nowrap;
+    animation: bannerTyping 3s steps(8, end) infinite, bannerCursor 0.75s step-end infinite;
+}
+
+.banner__desc {
+    font-size: 20px;
+    color: hsl(var(--white));
+    max-width: 664px;
+    margin-bottom: 60px;
+}
+
+.banner__btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner__outline-btn {
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--white));
+    background: transparent;
+}
+
+.banner__outline-btn:hover {
+    color: hsl(var(--base)) !important;
+    border-color: hsl(var(--white)) !important;
+    background: hsl(var(--white)) !important;
+}
+
+.banner__info-icon {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: hsl(var(--white));
+    gap: 10px;
+}
+
+.banner__info-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.banner__info__title {
+    color: hsl(var(--white));
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.banner__info-item {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.banner__info__link {
+    color: hsl(var(--white));
+}
+
+.banner__info__link:hover {
+    color: hsl(var(--white)/0.8);
+}
+
+@keyframes bannerTyping {
+    0%, 15% {
+        width: 0;
+    }
+
+    55%, 85% {
+        width: 8ch;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes bannerCursor {
+    0%, 100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: hsl(var(--white));
+    }
+}
+/* ======================  Banner Section End  ======================*/
 /*# sourceMappingURL=main.css.map */

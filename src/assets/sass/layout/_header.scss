@@ -193,7 +193,7 @@
                     display: inline-flex;
                     align-items: center;
                     padding: 8px 0;
-                    color: hsl(var(--heading-color));
+                    color: hsl(var(--white));
                     font-size: 16px;
                     font-weight: 400;
                     transition: .3s;
@@ -210,14 +210,14 @@
                         width: 0;
                         height: 2px;
                         border-radius: 100px;
-                        background: hsl(var(--base));
+                        background: hsl(var(--white));
                         transform: translateX(-50%);
                         transition: width .3s ease;
                     }
 
                     &:hover,
                     &.active {
-                        color: hsl(var(--base));
+                        color: hsl(var(--white));
 
                         &::after {
                             width: 100%;

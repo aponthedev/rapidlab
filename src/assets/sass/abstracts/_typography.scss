@@ -27,11 +27,17 @@ span {
 }
 
 h1,
+.h1,
 h2,
+.h2,
 h3,
+.h3,
 h4,
+.h4,
 h5,
-h6 {
+.h5,
+h6,
+.h6 {
   margin: 0 0 15px 0;
   font-family: var(--heading-font);
   color: hsl(var(--heading-color));
@@ -42,28 +48,98 @@ h6 {
   }
 }
 
-h1 {
-  font-size: 48px;
+h1,
+.h1 {
+  font-size: rem(64px);
+  @include xl-screen {
+    font-size: rem(54px);
+  }
+  @include lg-screen {
+    font-size: rem(48px);
+  }
+  @include md-screen {
+    font-size: rem(42px);
+  }
+  @include sm-screen {
+    font-size: rem(36px);
+  }
+  @include msm-screen {
+    font-size: rem(32px);
+  }
 }
-
-h2 {
-  font-size: 40px;
+h2,
+.h2 {
+  font-size: rem(48px);
+  @include xl-screen {
+    font-size: rem(42px);
+  }
+  @include lg-screen {
+    font-size: rem(36px);
+  }
+  @include md-screen {
+    font-size: rem(32px);
+  }
+  @include msm-screen {
+    font-size: rem(28px);
+  }
 }
-
-h3 {
-  font-size: 30px;
+h3,
+.h3 {
+  font-size: rem(40px);
+  @include xl-screen {
+    font-size: rem(38px);
+  }
+  @include lg-screen {
+    font-size: rem(36px);
+  }
+  @include md-screen {
+    font-size: rem(32px);
+  }
+  @include sm-screen {
+    font-size: rem(28px);
+  }
+  @include msm-screen {
+    font-size: rem(24px);
+  }
 }
-
-h4 {
-  font-size: 24px;
+h4,
+.h4 {
+  font-size: rem(32px);
+  @include xl-screen {
+    font-size: rem(28px);
+  }
+  @include lg-screen {
+    font-size: rem(26px);
+  }
+  @include md-screen {
+    font-size: rem(24px);
+  }
+  @include msm-screen {
+    font-size: rem(20px);
+  }
 }
-
-h5 {
-  font-size: 20px;
+h5,
+.h5 {
+  font-size: rem(24px);
+  @include lg-screen {
+    font-size: rem(22px);
+  }
+  @include md-screen {
+    font-size: rem(20px);
+  }
+  @include sm-screen {
+    font-size: rem(18px);
+  }
 }
-
-h6 {
-  font-size: 16px;
+h6,
+.h6 {
+  font-size: rem(20px);
+  @include lg-screen {
+    font-size: rem(18px);
+  }
+  @include md-screen {
+    font-size: rem(16px);
+  }
 }
 
 h1>a,
