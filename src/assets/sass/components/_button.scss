@@ -1,9 +1,9 @@
 /* ================================= Button Css Start =========================== */
-.btn-check:checked+.btn,
+.btn-check:checked + .btn,
 .btn.active,
 .btn.show,
 .btn:first-child:active,
-:not(.btn-check)+.btn:active {
+:not(.btn-check) + .btn:active {
   color: none;
   background-color: none;
   border-color: none;
@@ -16,8 +16,8 @@
 .btn {
   color: hsl(var(--white)) !important;
   font-weight: 500;
-  padding: 17px 29px;
-  border-radius: 5px;
+  padding: 15px 28px;
+  border-radius: 14px;
   position: relative;
   z-index: 1;
   border: 1px solid transparent;
@@ -76,7 +76,7 @@
   }
 
   // ============= Gradient Button Start =======================
-  // @include gradient-btn(--base, --base, --base-two, 90deg);
+  @include gradient-btn(--base, --base, --base-two, 177deg);
   // ============= Gradient Button End =======================
 
   // ============= Different Color Button Start ==================

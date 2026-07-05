@@ -1,16 +1,16 @@
 /* Font Family*/
-@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100;200;300;400;500;600;700;800;900&family=Ubuntu:wght@300;400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 
 /* ========================= Css Variables Start ======================== */
 :root {
   /* Font Family */
-  --heading-font: 'Ubuntu', sans-serif;
-  --body-font: 'Geologica', sans-serif;
+  --heading-font: "Plus Jakarta Sans", sans-serif;
+  --body-font:"Inter", sans-serif;
 
   /* ========================= Theme Color Start ============================= */
-  @include colorVariable(--base, #7C3AED, 10);
+  @include colorVariable(--base, #4A17CA, 10);
 
-  @include colorVariable(--base-two, #0093ce, 10);
+  @include colorVariable(--base-two, #7C4DFF, 10);
   /* ========================= Theme Color End ============================= */
 
   /* ========================= Color Variables Start =========================== */

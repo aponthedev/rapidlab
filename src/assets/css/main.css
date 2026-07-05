@@ -1,14 +1,14 @@
 /* Font Family*/
-@import url("https://fonts.googleapis.com/css2?family=Geologica:wght@100;200;300;400;500;600;700;800;900&family=Ubuntu:wght@300;400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
 /* ========================= Css Variables Start ======================== */
 :root {
   /* Font Family */
-    --heading-font: "Ubuntu", sans-serif;
-    --body-font: "Geologica", sans-serif;
+    --heading-font: "Plus Jakarta Sans", sans-serif;
+    --body-font: "Inter", sans-serif;
   /* ========================= Theme Color Start ============================= */
-    --base-h: 262;
-    --base-s: 83%;
-    --base-l: 58%;
+    --base-h: 257;
+    --base-s: 80%;
+    --base-l: 44%;
     --base: var(--base-h) var(--base-s) var(--base-l);
     --base-d-100: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.1);
     --base-d-200: var(--base-h) var(--base-s) calc(var(--base-l) - var(--base-l) * 0.2);
@@ -30,9 +30,9 @@
     --base-l-800: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.8);
     --base-l-900: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 0.9);
     --base-l-1000: var(--base-h) calc(var(--base-s)) calc(var(--base-l) + (100% - var(--base-l)) * 1);
-    --base-two-h: 197;
+    --base-two-h: 256;
     --base-two-s: 100%;
-    --base-two-l: 40%;
+    --base-two-l: 65%;
     --base-two: var(--base-two-h) var(--base-two-s) var(--base-two-l);
     --base-two-d-100: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.1);
     --base-two-d-200: var(--base-two-h) var(--base-two-s) calc(var(--base-two-l) - var(--base-two-l) * 0.2);
@@ -1965,8 +1965,8 @@ button:focus {
 .btn {
     color: hsl(var(--white)) !important;
     font-weight: 500;
-    padding: 17px 29px;
-    border-radius: 5px;
+    padding: 15px 28px;
+    border-radius: 14px;
     position: relative;
     z-index: 1;
     border: 1px solid transparent;
@@ -2031,6 +2031,68 @@ button:focus {
     line-height: 35px;
     font-size: 15px;
     padding: 0;
+}
+
+.btn--base {
+    position: relative;
+}
+
+.btn--base::before, .btn--base::after {
+    position: absolute;
+    content: "";
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    background: linear-gradient(177deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
+    border-radius: inherit !important;
+    z-index: -1;
+    transition: 0.2s linear;
+}
+
+.btn--base::after {
+    background: linear-gradient(177deg, hsl(var(--base)) 0%, hsl(var(--base-two)) 100%);
+    visibility: hidden;
+    opacity: 0;
+}
+
+.btn--base:hover::after, .btn--base:focus::after, .btn--base:focus-visible::after {
+    visibility: visible;
+    opacity: 1;
+}
+
+.btn-outline--base {
+    background-color: transparent !important;
+    border: 1px solid hsl(var(--base)) !important;
+    color: hsl(var(--base)) !important;
+    position: relative;
+    transition: 0.2s linear;
+}
+
+.btn-outline--base::before, .btn-outline--base::after {
+    position: absolute;
+    content: "";
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    background: linear-gradient(177deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
+    border-radius: inherit !important;
+    z-index: -1;
+    transition: 0.2s linear;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.btn-outline--base:hover, .btn-outline--base:focus, .btn-outline--base:focus-visible {
+    color: hsl(var(--white)) !important;
+}
+
+.btn-outline--base:hover::before, .btn-outline--base:hover::after, .btn-outline--base:focus::before, .btn-outline--base:focus::after, .btn-outline--base:focus-visible::before, .btn-outline--base:focus-visible::after {
+    visibility: visible;
+    opacity: 1;
 }
 
 .btn--base {
