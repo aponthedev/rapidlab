@@ -1,0 +1,87 @@
+/* ======================  Counter Section Start  ======================*/
+.counter {
+ background-color: hsl(var(--black) / 0.02);
+
+  &__heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 65px;
+
+    @include md-screen {
+      align-items: flex-start;
+      flex-direction: column;
+      margin-bottom: 45px;
+    }
+  }
+
+  &__item {
+    position: relative;
+    min-height: 160px;
+    padding: 48px 20px 28px;
+    border-radius: 8px;
+    text-align: center;
+    background:
+      linear-gradient(hsl(var(--black) / 0.72), hsl(var(--black) / 0.72)),
+      url("../images/about/about-image.png") center / cover no-repeat;
+    box-shadow: 0 16px 40px hsl(var(--black) / 0.12);
+
+    &__icon {
+      position: absolute;
+      top: -55px;
+      left: 50%;
+      width: 110px;
+      height: 110px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: hsl(var(--white));
+      background: hsl(var(--base));
+      border: 6px solid hsl(var(--white));
+      transform: translateX(-50%);
+      font-size: 36px;
+      box-shadow: 0 12px 24px hsl(var(--base) / 0.22);
+    }
+
+    &__number {
+      margin-bottom: 8px;
+      font-size: 52px;
+      line-height: 1;
+      font-weight: 800;
+      color: hsl(var(--white));
+          margin-top: 12px;
+
+      @include xl-screen {
+        font-size: 44px;
+      }
+    }
+
+    &__title {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: -20px;
+      display: block;
+      padding: 10px 12px;
+      border-radius: 6px;
+      color: hsl(var(--white));
+      background: hsl(var(--heading-color));
+      border: 4px solid hsl(var(--white));
+      font-size: 14px;
+      line-height: 1.1;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+  }
+
+  &__item__wrap{
+    margin-top: 40px;
+  }
+}
+
+.counter .section-heading {
+  max-width: 715px;
+}
+/* ======================  Counter Section End  ======================*/
