@@ -5,7 +5,7 @@
  min-height: 919px;
   overflow: hidden;
   padding: 170px 0 70px;
-  background: #f3f9f9;
+  background: hsl(var(--base) / 0.1);
 
   @include lg-screen {
     min-height: auto;
@@ -308,3 +308,32 @@ position: absolute;
   }
 }
 /* ======================  Banner Section End  ======================*/
+
+.banner__card{
+      max-width: 200px;
+      position: absolute;
+      right: 0;
+      top: 70px;
+      z-index: 1;
+      animation: bannerCardFloat 4.5s ease-in-out infinite;
+
+      img {
+        width: 100%;
+        display: block;
+      }
+
+      &:hover {
+        animation-play-state: paused;
+      }
+}
+
+@keyframes bannerCardFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(3deg);
+  }
+}
