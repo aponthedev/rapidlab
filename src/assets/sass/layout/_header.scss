@@ -133,7 +133,7 @@
     &.fixed-header {
         position: fixed;
         top: 0px;
-        background-color: hsl(var(--black));
+        background-color: hsl(var(--white));
         box-shadow: var(--box-shadow);
         transition: 0.25s linear;
         animation: slide-down 0.6s;
@@ -193,7 +193,7 @@
                     display: inline-flex;
                     align-items: center;
                     padding: 8px 0;
-                    color: hsl(var(--white));
+                    color: hsl(var(--black));
                     font-size: 16px;
                     font-weight: 400;
                     transition: .3s;
@@ -210,14 +210,14 @@
                         width: 0;
                         height: 2px;
                         border-radius: 100px;
-                        background: hsl(var(--white));
+                        background: hsl(var(--base));
                         transform: translateX(-50%);
                         transition: width .3s ease;
                     }
 
                     &:hover,
                     &.active {
-                        color: hsl(var(--white));
+                        color: hsl(var(--base));
 
                         &::after {
                             width: 100%;
