@@ -1,5 +1,199 @@
 /* ======================  About Section Start  ======================*/
-.about{
+.about {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
 
+
+
+.about__left {
+    position: relative;
+    z-index: 1;
+    padding-right: 40px;
+}
+
+@media screen and (max-width: 424px) {
+    .about__left {
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .about__thumb {
+        max-width: 490px;
+        margin: auto;
+    }
+}
+
+.about__thumb img {
+    width: 100%;
+    border-radius: 36px 0 36px 36px;
+    display: block;
+}
+
+.about__odometer {
+    position: absolute;
+    top: 20px;
+      right: 127px;
+    z-index: 3;
+    min-width: 170px;
+    padding: 18px 22px;
+    border: 4px solid hsl(var(--white));
+    border-radius: 20px;
+    background: hsl(var(--base));
+    
+    
+    text-align: center;
+    animation: aboutCounterFloat 6s ease-in-out infinite;
+
+    h3 {
+        color: hsl(var(--white));
+        font-size: 34px;
+        font-weight: 800;
+        line-height: 1;
+        margin-bottom: 6px;
+    }
+
+    p {
+        color: hsl(var(--white));
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .about__odometer {
+        right: 35px;
+        min-width: 135px;
+        padding: 15px 18px;
+
+        h3 {
+            font-size: 28px;
+        }
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .about__odometer {
+        right: 70px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .about__odometer {
+        top: 12px;
+        right: 15px;
+        min-width: 118px;
+        padding: 12px 14px;
+
+        h3 {
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 12px;
+        }
+    }
+}
+
+.about__content {
+    padding-left: 10px;
+}
+
+.about__tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: hsl(var(--base));
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.about__title {
+    margin-bottom: 20px;
+}
+
+.about__title span {
+    position: relative;
+    display: inline-block;
+    color: hsl(var(--black));
+}
+
+.about__title span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: -6px;
+    bottom: 6px;
+    height: 12px;
+    background: hsl(var(--base)/0.3);
+    z-index: -1;
+    border-radius: 30px;
+}
+
+.about__intro {
+    margin-bottom: 34px;
+    color: hsl(var(--black)/0.82);
+}
+
+.about__item {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.about__item__icon {
+    height: 56px;
+    width: 56px;
+    color: hsl(var(--base));
+    background-color: hsl(var(--base)/0.1);
+    border: 1px solid hsl(var(--base)/0.12);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+}
+
+.about__item__title {
+    font-size: 18px;
+    color: hsl(var(--heading-color));
+    margin-bottom: 0px;
+}
+
+.about__item__desc {
+    font-size: 16px;
+    color: hsl(var(--black)/0.82);
+    margin-bottom: 0;
+}
+
+
+
+
+
+@keyframes aboutCounterFloat {
+    0%, 100% {
+        transform: translateY(-10px);
+    }
+
+    50% {
+        transform: translateY(18px);
+    }
 }
 /* ======================  About Section End  ======================*/
+@media screen and (max-width: 1199px) {
+    .about .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .about .section-heading h2 svg {
+        width: 160px;
+    }
+}

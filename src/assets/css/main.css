@@ -567,16 +567,8 @@ button:focus {
 
 /* ======================  Overlay End  ======================*/
 /* ======================  Section Heading Start  ======================*/
-.section__heading {
-    max-width: 530px;
-    margin-inline: auto;
-}
-
-@media screen and (max-width: 575px) {
-    .section__heading {
-        max-width: 430px;
-        margin-inline: auto !important;
-    }
+.section-heading {
+    margin-bottom: 40px;
 }
 
 .section__heading span {
@@ -598,16 +590,18 @@ button:focus {
     }
 }
 
-.section__heading h2 {
+.section-heading h2 {
+    font-size: 50px;
+    font-weight: 900;
     margin-bottom: 16px;
 }
 
-.section__heading a {
+.section-heading a {
     margin-top: 40px;
 }
 
 @media screen and (max-width: 767px) {
-    .section__heading a {
+    .section-heading a {
         margin-top: 24px;
     }
 }
@@ -739,6 +733,14 @@ button:focus {
     }
 }
 /* ======================  wyg End  ======================*/
+.gradient__text {
+    background-image: linear-gradient(90deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
+    color: hsl(var(--base));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 /* ================================= Background Color Css Start =========================== */
 .bg--base {
     background-color: hsl(var(--base)) !important;
@@ -3251,8 +3253,8 @@ input[type=number] {
 
 .custom--tab .nav-item .nav-link {
     color: hsl(var(--heading-color));
-    padding: 14px 30px;
-    background-color: hsl(var(--white)) !important;
+    padding: 8px 28px;
+    background-color: linear-gradient(90deg, hsl(var(--base)), hsl(var(--base-two))) !important;
     border-radius: 12px;
     transition: 0.4s;
     font-weight: 600;
@@ -3266,13 +3268,13 @@ input[type=number] {
 }
 
 .custom--tab .nav-item .nav-link.active {
-    color: hsl(var(--black));
+    color: hsl(var(--white));
     background-color: hsl(var(--base)) !important;
     border: 1px solid transparent !important;
 }
 
 .custom--tab .nav-item .nav-link.active:hover {
-    color: hsl(var(--black));
+    color: hsl(var(--white));
 }
 
 .custom--tab .nav-item .nav-link:hover {
@@ -3282,6 +3284,10 @@ input[type=number] {
 .custom--tab .nav-item #pills-disabled-tab.nav-link {
     background-color: hsl(var(--black)/0.04) !important;
     color: hsl(var(--heading-color)/0.6);
+}
+
+.custom--tab:hover + .tab-content .tab-pane.active .plan__card__thumb img {
+    transform: translateY(-6px) scale(1.05);
 }
 
 /* ================================= Tab Css End =========================== */
@@ -3923,7 +3929,7 @@ input[type=number] {
 .header__area.fixed-header {
     position: fixed;
     top: 0px;
-    background-color: hsl(var(--white));
+    background-color: hsl(var(--black));
     box-shadow: var(--box-shadow);
     transition: 0.25s linear;
     animation: slide-down 0.6s;
@@ -4835,7 +4841,7 @@ input[type=number] {
     height: 100%;
     content: "";
     z-index: -1;
-    background: linear-gradient(90deg, hsl(var(--base)) 0%, hsl(var(--base)/0) 70%);
+    background: linear-gradient(90deg, hsl(var(--black)/0.9) 0%, hsl(var(--black)/0) 70%);
 }
 
 .banner__bg {
@@ -4897,7 +4903,11 @@ input[type=number] {
     overflow: hidden;
     width: 0;
     max-width: max-content;
-    color: hsl(var(--white));
+    background-image: linear-gradient(177deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
+    color: hsl(var(--base));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     border-right: 4px solid hsl(var(--white));
     white-space: nowrap;
     animation: bannerTyping 3s steps(8, end) infinite, bannerCursor 0.75s step-end infinite;
@@ -5000,6 +5010,7 @@ input[type=number] {
 .brand__area {
     position: relative;
     z-index: 1;
+    background-color: hsl(var(--base)/0.02);
 }
 
 .slide-transition {
@@ -5019,5 +5030,435 @@ input[type=number] {
 }
 /* ======================  Brand Section End  ======================*/
 /* ======================  About Section Start  ======================*/
+.about {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.about__left {
+    position: relative;
+    z-index: 1;
+    padding-right: 40px;
+}
+
+@media screen and (max-width: 424px) {
+    .about__left {
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .about__thumb {
+        max-width: 490px;
+        margin: auto;
+    }
+}
+
+.about__thumb img {
+    width: 100%;
+    border-radius: 36px 0 36px 36px;
+    display: block;
+}
+
+.about__odometer {
+    position: absolute;
+    top: 20px;
+    right: 127px;
+    z-index: 3;
+    min-width: 170px;
+    padding: 18px 22px;
+    border: 4px solid hsl(var(--white));
+    border-radius: 20px;
+    background: hsl(var(--base));
+    text-align: center;
+    animation: aboutCounterFloat 6s ease-in-out infinite;
+}
+
+.about__odometer h3 {
+    color: hsl(var(--white));
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.about__odometer p {
+    color: hsl(var(--white));
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 1199px) {
+    .about__odometer {
+        right: 35px;
+        min-width: 135px;
+        padding: 15px 18px;
+    }
+
+    .about__odometer h3 {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .about__odometer {
+        right: 70px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .about__odometer {
+        top: 12px;
+        right: 15px;
+        min-width: 118px;
+        padding: 12px 14px;
+    }
+
+    .about__odometer h3 {
+        font-size: 24px;
+    }
+
+    .about__odometer p {
+        font-size: 12px;
+    }
+}
+
+.about__content {
+    padding-left: 10px;
+}
+
+.about__tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: hsl(var(--base));
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.about__title {
+    margin-bottom: 20px;
+}
+
+.about__title span {
+    position: relative;
+    display: inline-block;
+    color: hsl(var(--black));
+}
+
+.about__title span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: -6px;
+    bottom: 6px;
+    height: 12px;
+    background: hsl(var(--base)/0.3);
+    z-index: -1;
+    border-radius: 30px;
+}
+
+.about__intro {
+    margin-bottom: 34px;
+    color: hsl(var(--black)/0.82);
+}
+
+.about__item {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.about__item__icon {
+    height: 56px;
+    width: 56px;
+    color: hsl(var(--base));
+    background-color: hsl(var(--base)/0.1);
+    border: 1px solid hsl(var(--base)/0.12);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+}
+
+.about__item__title {
+    font-size: 18px;
+    color: hsl(var(--heading-color));
+    margin-bottom: 0px;
+}
+
+.about__item__desc {
+    font-size: 16px;
+    color: hsl(var(--black)/0.82);
+    margin-bottom: 0;
+}
+
+@keyframes aboutCounterFloat {
+    0%, 100% {
+        transform: translateY(-10px);
+    }
+
+    50% {
+        transform: translateY(18px);
+    }
+}
 /* ======================  About Section End  ======================*/
+@media screen and (max-width: 1199px) {
+    .about .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .about .section-heading h2 svg {
+        width: 160px;
+    }
+}
+/* ======================  Featured Section Start  ======================*/
+.featured {
+    background-color: hsl(var(--black)/0.02);
+}
+
+.featured__card {
+    background-color: hsl(var(--white));
+    padding: 30px;
+    border-radius: 30px;
+    border: 1px solid hsl(var(--white));
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.featured__card::before, .featured__card::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 0;
+}
+
+.featured__card::before {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    top: -45px;
+    right: -35px;
+    background: linear-gradient(135deg, hsl(var(--base)/0.16), hsl(var(--base-two)/0.06));
+}
+
+.featured__card::after {
+    width: 95px;
+    height: 16px;
+    right: 22px;
+    bottom: 26px;
+    border-radius: 30px;
+    background-color: hsl(var(--base)/0.08);
+    transform: rotate(-28deg);
+}
+
+.featured__card:hover {
+    border-color: hsl(var(--base));
+}
+
+.featured__card:hover::before {
+    transform: scale(1.12);
+}
+
+.featured__card:hover::after {
+    background-color: hsl(var(--base)/0.16);
+}
+
+.featured__card:hover .featured__card__icon i,
+.featured__card:hover .featured__card__icon svg {
+    transform: scale(1.15);
+}
+
+.featured__card__icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(var(--base)/0.1);
+    color: hsl(var(--base));
+    border-radius: 16px;
+    margin-bottom: 24px;
+    border: 1px solid hsl(var(--base)/0.1);
+    position: relative;
+    z-index: 1;
+}
+
+.featured__card__icon i,
+.featured__card__icon svg {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.featured__card__icon i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.featured__card__title {
+    font-size: 24px;
+    font-weight: 700;
+    color: hsl(var(--heading-color));
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.featured__card__desc {
+    font-size: 16px;
+    color: hsl(var(--black)/0.82);
+    margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ======================  Featured Section End  ======================*/
+/* ======================  Feature-plan Section Start  ======================*/
+.plan__card {
+    padding: 14px;
+    border-radius: 20px;
+    background: hsl(var(--white));
+    border: 1px solid hsl(var(--black)/0.04);
+    transition: 0.4s ease;
+}
+
+@media screen and (max-width: 575px) {
+    .plan__card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+}
+
+.plan__card__heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.plan__card__title {
+    margin-bottom: 1px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: hsl(var(--heading-color));
+}
+
+@media screen and (max-width: 575px) {
+    .plan__card__title {
+        font-size: 22px;
+    }
+}
+
+.plan__card__subtitle {
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: hsl(var(--black)/0.72);
+}
+
+.plan__card__rate {
+    flex: 0 0 auto;
+    min-width: 96px;
+    padding: 14px 14px 13px;
+    border-radius: 12px;
+    text-align: center;
+    background: hsl(var(--white));
+    border: 1px solid hsl(var(--black)/0.05);
+}
+
+.plan__card__rate h4 {
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1;
+    color: hsl(var(--base));
+}
+
+.plan__card__rate span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: hsl(var(--base));
+}
+
+.plan__card__thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    margin-bottom: 26px;
+    border-bottom: 1px dashed hsl(var(--black)/0.12);
+    overflow: hidden;
+}
+
+.plan__card__thumb img {
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    transition: 0.45s ease;
+}
+
+.plan__card:hover .plan__card__thumb img {
+    transform: translateY(-6px) scale(1.05);
+}
+
+.plan__card__list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.plan__card__list li {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+}
+
+.plan__card__icon {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: hsl(var(--base));
+    background: hsl(var(--base)/0.1);
+    font-size: 16px;
+}
+
+.plan__card__label, .plan__card__value {
+    font-size: 15px;
+    font-weight: 600;
+    color: hsl(var(--black)/0.72);
+}
+
+@media screen and (max-width: 575px) {
+    .plan__card__label, .plan__card__value {
+        font-size: 14px;
+    }
+}
+
+.plan__card__value {
+    text-align: right;
+}
+
+/* ======================  Feature-plan Section End  ======================*/
 /*# sourceMappingURL=main.css.map */

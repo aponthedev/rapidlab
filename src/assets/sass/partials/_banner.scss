@@ -16,8 +16,8 @@
     z-index: -1;
     background: linear-gradient(
       90deg,
-      hsl(var(--base)) 0%,
-      hsl(var(--base) / 0) 70%
+      hsl(var(--black) / 0.9) 0%,
+      hsl(var(--black) / 0) 70%
     );
   }
 
@@ -66,7 +66,11 @@
     overflow: hidden;
     width: 0;
     max-width: max-content;
-    color: hsl(var(--white));
+    background-image: linear-gradient(177deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
+    color: hsl(var(--base));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     border-right: 4px solid hsl(var(--white));
     white-space: nowrap;
     animation:

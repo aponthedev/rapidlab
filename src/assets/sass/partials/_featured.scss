@@ -1,0 +1,107 @@
+/* ======================  Featured Section Start  ======================*/
+.featured{
+    background-color: hsl(var(--black) / 0.02);
+&__card{
+    background-color: hsl(var(--white));
+    padding: 30px;
+    border-radius: 30px;
+    border: 1px solid hsl(var(--white));
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+
+    &::before,
+    &::after{
+        content: "";
+        position: absolute;
+        pointer-events: none;
+        transition: 0.3s;
+        z-index: 0;
+    }
+
+    &::before{
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        top: -45px;
+        right: -35px;
+        background: linear-gradient(135deg, hsl(var(--base) / 0.16), hsl(var(--base-two) / 0.06));
+    }
+
+    &::after{
+        width: 95px;
+        height: 16px;
+        right: 22px;
+        bottom: 26px;
+        border-radius: 30px;
+        background-color: hsl(var(--base) / 0.08);
+        transform: rotate(-28deg);
+    }
+    
+    &:hover{
+        border-color: hsl(var(--base));   
+       
+        &::before{
+            transform: scale(1.12);
+        }
+
+        &::after{
+            background-color: hsl(var(--base) / 0.16);
+        }
+
+        .featured__card__icon{
+            i,
+            svg{
+                transform: scale(1.15);
+            }
+        }
+    }
+
+    &__icon{
+        width: 70px;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: hsl(var(--base) / 0.1);
+        color: hsl(var(--base));
+        border-radius: 16px;
+        margin-bottom: 24px;
+        border: 1px solid hsl(var(--base) / 0.1);
+        position: relative;
+        z-index: 1;
+
+        i,
+        svg{
+            width: 40px;
+            height: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        i{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+    }
+
+    &__title{
+        font-size: 24px;
+        font-weight: 700;
+        color: hsl(var(--heading-color));
+        margin-bottom: 10px;
+        position: relative;
+        z-index: 1;
+    }
+
+    &__desc{
+        font-size: 16px;
+        color: hsl(var(--black)/0.82);
+        margin-bottom: 0;
+        position: relative;
+        z-index: 1;
+    }
+}
+}
+/* ======================  Featured Section End  ======================*/

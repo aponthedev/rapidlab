@@ -1,0 +1,140 @@
+/* ======================  Feature-plan Section Start  ======================*/
+
+
+.plan__card {
+  padding: 14px;
+  border-radius: 20px;
+  background: hsl(var(--white));
+
+  border: 1px solid hsl(var(--black) / 0.04);
+  transition: 0.4s ease;
+
+  @include msm-screen {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  &__heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+
+  &__title {
+    margin-bottom: 1px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: hsl(var(--heading-color));
+
+    @include msm-screen {
+      font-size: 22px;
+    }
+  }
+
+  &__subtitle {
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: hsl(var(--black) / 0.72);
+  }
+
+  &__rate {
+    flex: 0 0 auto;
+    min-width: 96px;
+    padding: 14px 14px 13px;
+    border-radius: 12px;
+    text-align: center;
+    background: hsl(var(--white));
+    border: 1px solid hsl(var(--black) / 0.05);
+   
+
+    h4 {
+      margin-bottom: 5px;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1;
+      color: hsl(var(--base));
+    }
+
+    span {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: hsl(var(--base));
+    }
+  }
+
+  &__thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    margin-bottom: 26px;
+    border-bottom: 1px dashed hsl(var(--black) / 0.12);
+    overflow: hidden;
+
+    img {
+      width: 100%;
+
+      object-fit: contain;
+      display: block;
+      transition: 0.45s ease;
+    }
+  }
+
+  &:hover {
+    .plan__card__thumb {
+      img {
+        transform: translateY(-6px) scale(1.05);
+      }
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 28px;
+
+    li {
+      display: grid;
+      grid-template-columns: 40px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 14px;
+    }
+  }
+
+  &__icon {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: hsl(var(--base));
+    background: hsl(var(--base) / 0.1);
+    font-size: 16px;
+  }
+
+  &__label,
+  &__value {
+    font-size: 15px;
+    font-weight: 600;
+    color: hsl(var(--black) / 0.72);
+
+    @include msm-screen {
+      font-size: 14px;
+    }
+  }
+
+  &__value {
+    text-align: right;
+  }
+
+ 
+}
+/* ======================  Feature-plan Section End  ======================*/

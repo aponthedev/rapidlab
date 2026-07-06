@@ -11,8 +11,8 @@
 
         .nav-link {
             color: hsl(var(--heading-color));
-            padding: 14px 30px;
-            background-color: hsl(var(--white)) !important;
+            padding: 8px 28px;
+            background-color: linear-gradient(90deg, hsl(var(--base)), hsl(var(--base-two))) !important;
             border-radius: 12px;
             transition: .4s;
             font-weight: 600;
@@ -23,12 +23,12 @@
             }
 
             &.active {
-                color: hsl(var(--black));
+                color: hsl(var(--white));
                 background-color: hsl(var(--base)) !important;
                 border: 1px solid transparent !important;
 
                 &:hover {
-                    color: hsl(var(--black));
+                    color: hsl(var(--white));
                 }
             }
 
@@ -40,6 +40,16 @@
         #pills-disabled-tab.nav-link {
             background-color: hsl(var(--black) / 0.04) !important;
             color: hsl(var(--heading-color) / 0.6);
+        }
+    }
+}
+
+.custom--tab:hover + .tab-content {
+    .tab-pane.active {
+        .plan__card__thumb {
+            img {
+                transform: translateY(-6px) scale(1.05);
+            }
         }
     }
 }
