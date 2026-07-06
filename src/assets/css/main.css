@@ -2020,22 +2020,26 @@ button:focus {
 /* =========================== Accordion Css start ============================= */
 .accordion {
     display: grid;
-    gap: 14px;
+    gap: 0;
 }
 
 .accordion .accordion-item {
     overflow: hidden;
-    border: 1px solid hsl(var(--black)/0.1);
-    border-radius: 16px;
+    border-bottom: 1px solid hsl(var(--black)/0.1);
     background-color: hsl(var(--white)) !important;
-    box-shadow: 0 8px 25px hsl(var(--black)/0.04);
+    border-left: 0;
+    border-right: 0;
+    border-top: 0 !important;
+    border-radius: 0;
     transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
 }
 
-.accordion .accordion-item:has(.accordion-collapse.show) {
-    border-color: hsl(var(--base));
-    background-color: hsl(var(--base)/0.09) !important;
-    box-shadow: 0 14px 35px hsl(var(--black)/0.08);
+.accordion .accordion-item:first-child {
+    border-top: 1px solid hsl(var(--black)/0.1);
+}
+
+.accordion .accordion-item:last-child {
+    border-radius: 0;
 }
 
 .accordion .accordion-header {
@@ -2043,8 +2047,8 @@ button:focus {
 }
 
 .accordion .accordion-button {
-    min-height: 64px;
-    padding: 20px 58px 20px 24px;
+    min-height: 82px;
+    padding: 24px 64px 24px 24px;
     color: hsl(var(--heading-color));
     background-color: transparent;
     box-shadow: none;
@@ -2060,30 +2064,30 @@ button:focus {
 
 .accordion .accordion-button:focus-visible {
     z-index: 2;
-    box-shadow: inset 0 0 0 2px hsl(var(--base));
+    box-shadow: inset 0 0 0 2px hsl(var(--base)/0.3);
 }
 
 .accordion .accordion-button:not(.collapsed) {
     color: hsl(var(--black));
-    background-color: hsl(var(--base)/0.09) !important;
+    background-color: transparent !important;
     box-shadow: none;
+}
+
+.accordion .accordion-button, .accordion .accordion-button.collapsed {
+    border-radius: 0;
 }
 
 .accordion .accordion-button::after {
     position: absolute;
     right: 20px;
     top: 50%;
-    width: 34px;
-    height: 34px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
     background-image: none;
     color: hsl(var(--heading-color));
-    background-color: hsl(var(--section-bg));
     font-family: "Line Awesome Free";
-    font-size: 14px;
+    font-size: 30px;
     font-weight: 900;
     content: "\f067";
     transform: translateY(-50%);
@@ -2093,21 +2097,20 @@ button:focus {
 .accordion .accordion-button[aria-expanded=true]::after {
     content: "\f068";
     color: hsl(var(--black));
-    background-color: hsl(var(--base));
     transform: translateY(-50%) rotate(180deg);
 }
 
 .accordion .accordion-body {
-    padding: 0 24px 22px;
+    padding: 0 24px 24px;
     color: hsl(var(--body-color));
-    background-color: hsl(var(--base)/0.09);
+    background-color: transparent;
     font-size: 15px;
     line-height: 1.7;
 }
 
 @media screen and (max-width: 575px) {
     .accordion {
-        gap: 10px;
+        gap: 0;
     }
 
     .accordion .accordion-button {
@@ -5551,4 +5554,6 @@ input[type=number] {
 }
 
 /* ======================  Counter Section End  ======================*/
+/* ======================  Faq Section Start  ======================*/
+/* ======================  Faq Section End  ======================*/
 /*# sourceMappingURL=main.css.map */
