@@ -75,6 +75,13 @@
     padding: 0;
   }
 
+  &--white{
+    background-color: hsl(var(--white)) !important;
+    color: hsl(var(--black)) !important;
+  }
+
+  
+
   // ============= Gradient Button Start =======================
   @include gradient-btn(--base, --base, --base-two, 177deg);
   // ============= Gradient Button End =======================
@@ -87,6 +94,7 @@
   @include btn-style(--danger);
   @include btn-style(--warning);
   @include btn-style(--info);
+ 
 }
 
 /* ================================= Button Css End =========================== */

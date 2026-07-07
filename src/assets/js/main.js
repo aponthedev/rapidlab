@@ -126,31 +126,27 @@
 
 
   // ========================= Testimonial Swiper Js Start =====================
-  const swiperTestimonials = new Swiper('.slider__class', {
-    loop: true,
-    speed: 1000,
-    spaceBeteen: 32,
-    grabCursor: true,
-    effect: 'creative',
-    creativeEffect: {
-      prev: {
-        scale: ['0.9'],
-        opacity: 0,
+  if ($('.testimonial__slider').length) {
+    const swiperTestimonials = new Swiper('.testimonial__slider', {
+      loop: true,
+      speed: 900,
+      slidesPerView: 1,
+      spaceBetween: 30,
+      grabCursor: true,
+      effect: 'fade',
+      fadeEffect: {
+        crossFade: true,
       },
-      next: {
-        scale: ['0.9'],
-        opacity: 0,
+      autoplay: {
+        delay: 3500,
+        disableOnInteraction: false,
       },
-    },
-    autoplay: {
-      delay: 3500,
-      disableOnInteraction: false,
-    },
-    pagination: {
-      el: '.swiper-pagination',
-      clickable: true,
-    },
-  });
+      pagination: {
+        el: '.testimonial__dots',
+        clickable: true,
+      },
+    });
+  }
   // ========================= Testimonial Swiper Js End =====================
 
 

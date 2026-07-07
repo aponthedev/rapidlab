@@ -7,6 +7,24 @@
   padding: 170px 0 70px;
   background: hsl(var(--base) / 0.1);
 
+  &__balance{
+    max-width: 200px;
+    position: absolute;
+    left: 54px;
+    bottom: -88px;
+    z-index: 2;
+    animation: bannerBalanceFloat 5s ease-in-out infinite;
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    &:hover {
+      animation-play-state: paused;
+    }
+  }
+
   @include lg-screen {
     min-height: auto;
     padding: 150px 0 80px;
@@ -141,8 +159,8 @@
     align-items: center;
 
     span {
-      width: 56px;
-      height: 56px;
+      width: 45px;
+      height: 45px;
       display: inline-flex;
       overflow: hidden;
       border: 3px solid hsl(var(--white));
@@ -169,7 +187,7 @@
 
     h5 {
       margin-bottom: 0;
-      font-size: 24px;
+      font-size: 18px;
       font-weight: 800;
       color: hsl(var(--heading-color));
     }
@@ -186,10 +204,10 @@
     grid-column: 1 / -1;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
     margin-bottom: 4px;
-    color: hsl(var(--base));
-    font-size: 22px;
+    color: hsl(var(--warning));
+    font-size: 15px;
   }
 
   &__visual {
@@ -305,6 +323,17 @@ position: absolute;
 
   100% {
     transform: scale(1.08) translateX(-24px);
+  }
+}
+
+@keyframes bannerBalanceFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-16px) rotate(-3deg);
   }
 }
 /* ======================  Banner Section End  ======================*/

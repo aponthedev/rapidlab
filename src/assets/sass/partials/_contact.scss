@@ -1,0 +1,219 @@
+/* ======================  Contact Section Start  ======================*/
+.contact {
+  position: relative;
+  overflow: hidden;
+ 
+
+  &__content,
+  &__form-card,
+  &__schedule,
+  &__map {
+    height: 100%;
+    border: 1px solid hsl(var(--black) / 0.06);
+    border-radius: 24px;
+    background: hsl(var(--white));
+   
+  }
+
+  &__content {
+    padding: 42px;
+
+    @include msm-screen {
+      padding: 28px 22px;
+    }
+  }
+
+  &__subtitle {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: hsl(var(--base));
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin-bottom: 18px;
+    color: hsl(var(--heading-color));
+    font-size: 35px;
+    line-height: 1.18;
+    font-weight: 800;
+
+    @include md-screen {
+      font-size: 34px;
+    }
+
+    @include msm-screen {
+      font-size: 28px;
+    }
+  }
+
+  &__desc {
+    margin-bottom: 34px;
+    color: hsl(var(--body-color) / 0.76);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  &__info {
+    display: grid;
+    gap: 18px;
+  }
+
+  &__info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px;
+    border-radius: 16px;
+    background: hsl(var(--base) / 0.06);
+  }
+
+  &__info-title {
+    margin-bottom: 6px;
+    color: hsl(var(--heading-color));
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  &__info-text,
+  &__info-link {
+    margin-bottom: 0;
+    color: hsl(var(--body-color) / 0.75);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__info-link:hover {
+    color: hsl(var(--base));
+  }
+
+  &__info-icon,
+  &__schedule-icon {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    color: hsl(var(--white));
+    background: linear-gradient(135deg, hsl(var(--base)), hsl(var(--base-two)));
+    font-size: 18px;
+  }
+
+  &__form-card {
+    padding: 42px;
+
+    @include msm-screen {
+      padding: 28px 22px;
+    }
+  }
+
+  &__form-heading {
+    margin-bottom: 30px;
+  }
+
+  &__form-title {
+    margin-bottom: 8px;
+    color: hsl(var(--heading-color));
+    font-size: 30px;
+    font-weight: 800;
+  }
+
+  &__form-desc {
+    margin-bottom: 0;
+    color: hsl(var(--body-color) / 0.72);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__label {
+    color: hsl(var(--heading-color));
+    font-weight: 700;
+  }
+
+  &__field,
+  &__select {
+    border-color: hsl(var(--black) / 0.1);
+    color: hsl(var(--body-color)) !important;
+    background: hsl(var(--white));
+
+    &::placeholder {
+      color: hsl(var(--body-color) / 0.48);
+    }
+
+    &:focus {
+      border-color: hsl(var(--base));
+      color: hsl(var(--body-color)) !important;
+      background: hsl(var(--white));
+    }
+  }
+
+  &__message {
+    min-height: 150px;
+  }
+
+  &__bottom {
+    margin-top: 30px;
+  }
+
+  &__schedule {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 30px;
+  }
+
+  &__schedule-title {
+    margin-bottom: 12px;
+    color: hsl(var(--heading-color));
+    font-size: 22px;
+    font-weight: 800;
+  }
+
+  &__schedule-text {
+    margin-bottom: 6px;
+    color: hsl(var(--body-color) / 0.72);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__schedule-text--last {
+    margin-bottom: 0;
+  }
+
+  &__map {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 34px;
+    text-align: center;
+    background:
+      linear-gradient(hsl(var(--base) / 0.82), hsl(var(--base-two) / 0.82)),
+      url("../images/location-image.png") center / cover no-repeat;
+  }
+
+  &__map-icon {
+    margin-bottom: 16px;
+    color: hsl(var(--white));
+    font-size: 44px;
+  }
+
+  &__map-title {
+    margin-bottom: 8px;
+    color: hsl(var(--white));
+    font-size: 24px;
+    font-weight: 800;
+  }
+
+  &__map-text {
+    margin-bottom: 0;
+    color: hsl(var(--white) / 0.86);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
+/* ======================  Contact Section End  ======================*/

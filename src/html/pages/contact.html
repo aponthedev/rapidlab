@@ -1,0 +1,128 @@
+@@include('../partials/_template-top.html')
+@@include('../partials/_header.html')
+<main>
+
+    @@include('../partials/_breadcrumb.html', {
+    "breadcrumbText": "Contact Us"
+    })
+
+    <!--==========================  Contact Section Start  ==========================-->
+    <section class="contact py-120">
+        <div class="container">
+            <div class="row gy-5 align-items-stretch">
+                <div class="col-lg-5">
+                    <div class="contact__content">
+                        <span class="contact__subtitle">Contact our team</span>
+                        <h2 class="contact__title">Let us help you choose the right loan plan.</h2>
+                        <p class="contact__desc">
+                            Have a question about eligibility, documents, repayment, or application
+                            status? Send us a message and our finance support team will respond shortly.
+                        </p>
+
+                        <div class="contact__info">
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </span>
+                                <div>
+                                    <h5 class="contact__info-title">Office Address</h5>
+                                    <p class="contact__info-text">4517 Washington Ave. Manchester, Kentucky 39495</p>
+                                </div>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+                                <div>
+                                    <h5 class="contact__info-title">Email Address</h5>
+                                    <a href="mailto:support@example.com" class="contact__info-link">support@example.com</a>
+                                </div>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </span>
+                                <div>
+                                    <h5 class="contact__info-title">Phone Number</h5>
+                                    <a href="tel:+880123456789" class="contact__info-link">+880 123 456 789</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="contact__form-card">
+                        <div class="contact__form-heading">
+                            <h3 class="contact__form-title">Send a Message</h3>
+                            <p class="contact__form-desc">Fill out the form and we will get back to you within one business day.</p>
+                        </div>
+                        <form>
+                            <div class="row gy-4">
+                                <div class="col-sm-6">
+                                    <label class="form-label contact__label">Full Name</label>
+                                    <input type="text" class="form-control contact__field" placeholder="Your name" />
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label contact__label">Email Address</label>
+                                    <input type="email" class="form-control contact__field" placeholder="Your email" />
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label contact__label">Phone Number</label>
+                                    <input type="text" class="form-control contact__field" placeholder="Phone number" />
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label contact__label">Loan Type</label>
+                                    <select class="form-select select2 contact__select">
+                                        <option selected>Choose loan type</option>
+                                        <option>Home Loan</option>
+                                        <option>Business Loan</option>
+                                        <option>Education Loan</option>
+                                        <option>Car Loan</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label contact__label">Message</label>
+                                    <textarea class="form-control contact__field contact__message" placeholder="Tell us how we can help"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn--base pill">Submit Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__bottom">
+                <div class="row gy-4 align-items-stretch">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="contact__schedule">
+                            <span class="contact__schedule-icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </span>
+                            <div>
+                                <h4 class="contact__schedule-title">Working Hours</h4>
+                                <p class="contact__schedule-text">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p class="contact__schedule-text contact__schedule-text--last">Saturday: 10:00 AM - 3:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 col-md-6">
+                        <a href="https://maps.app.goo.gl/MYhkU74J5zWQnUSLA" class="contact__map">
+                            <div class="contact__map-content">
+                                <i class="fa-solid fa-map-location-dot contact__map-icon"></i>
+                                <h4 class="contact__map-title">Visit Our Office</h4>
+                                <p class="contact__map-text">4517 Washington Ave. Manchester, Kentucky 39495</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==========================  Contact Section End  ==========================-->
+
+</main>
+@@include('../partials/_footer.html')
+@@include('../partials/_template-bottom.html')

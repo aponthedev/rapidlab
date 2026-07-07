@@ -40,25 +40,26 @@ label.required:after {
 
 /* Form Control Start */
 .form-control {
-  border-radius: 5px;
+  border-radius: 15px;
   font-weight: 400;
   outline: none;
   width: 100%;
   padding: 14px 18px;
   background-color: transparent;
-  border: 1px solid hsl(var(--black) / 0.1);
-  color: hsl(var(--black));
+  border: 1px solid hsl(var(--white) / 0.4);
+  color: hsl(var(--white));
   line-height: 1;
 
   &::placeholder {
-    color: hsl(var(--black) / 0.6);
+    color: hsl(var(--white) / 0.6);
     font-size: 14px;
   }
 
-  &:focus {
-    background-color: hsl(var(--white));
-    border-color: hsl(var(--black) / 0.2);
+  &:focus {    
+    border-color: hsl(var(--white));
     box-shadow: none;
+    background-color: transparent;
+    color: hsl(var(--white));
   }
 
   &:disabled,

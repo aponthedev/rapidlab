@@ -1,52 +1,145 @@
 /* ====================== Breadcrumb Css Start ==================== */
 .breadcrumb {
-  background-color: hsl(var(--warning));
+  position: relative;
+  z-index: 1;
   margin-bottom: 0;
   padding-top: 150px;
   padding-bottom: 100px;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, hsl(var(--base) / 0.11), hsl(var(--base-two) / 0.05)),
+    hsl(var(--white));
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(90deg, hsl(var(--base) / 0.06) 1px, transparent 1px),
+      linear-gradient(180deg, hsl(var(--base) / 0.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+    content: "";
+    animation: breadcrumbGridMove 18s linear infinite;
+  }
+
+  &::after {
+    position: absolute;
+    right: -140px;
+    top: -120px;
+    z-index: -1;
+    width: 520px;
+    height: 360px;
+    border-radius: 0 0 0 140px;
+    background: linear-gradient(135deg, hsl(var(--base) / 0.16), hsl(var(--base-two) / 0.08));
+    transform: rotate(-8deg);
+    content: "";
+    animation: breadcrumbPanelFloat 6s ease-in-out infinite;
+  }
+
+  @include md-screen {
+    padding-top: 135px;
+    padding-bottom: 80px;
+  }
+
+  @include msm-screen {
+    padding-top: 125px;
+    padding-bottom: 65px;
+  }
 
   &__wrapper {
+    position: relative;
+    z-index: 2;
     text-align: center;
+    animation: breadcrumbContentUp 0.8s ease both;
   }
 
   &__title {
-    margin-bottom: 10px;
-    color: hsl(var(--black));
+    margin-bottom: 14px;
+    color: hsl(var(--heading-color));
+    font-size: 45px;
+    line-height: 1.15;
+    font-weight: 800;
+
+    @include md-screen {
+      font-size: 38px;
+    }
+
+    @include msm-screen {
+      font-size: 32px;
+    }
   }
 
   &__list {
     display: flex;
-    flex-wrap: wrap;
+    align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 8px;
+    animation: breadcrumbContentUp 0.8s 0.12s ease both;
   }
 
   &__item {
-    color: hsl(var(--black));
-    font-weight: 400;
-    font-size: 16px;
     display: flex;
     align-items: center;
+    color: hsl(var(--body-color));
+    font-size: 16px;
+    font-weight: 500;
+  }
 
-    &-dot {
-      width: 6px;
-      height: 6px;
-      background-color: hsl(var(--black));
-      border-radius: 50%;
-    }
+  &__item-dot {
+    width: 6px;
+    height: 6px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: hsl(var(--base));
+  }
 
-    &-text {
-      color: hsl(var(--base));
-    }
+  &__item-text {
+    color: hsl(var(--base));
+    font-weight: 700;
   }
 
   &__link {
-    color: hsl(var(--black));
-    font-weight: 500;
+    color: hsl(var(--body-color));
+    font-weight: 600;
 
     &:hover {
       color: hsl(var(--base));
     }
+  }
+}
+
+@keyframes breadcrumbGridMove {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+
+  100% {
+    background-position: 44px 0, 0 44px;
+  }
+}
+
+@keyframes breadcrumbPanelFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-8deg);
+  }
+
+  50% {
+    transform: translateY(14px) rotate(-8deg);
+  }
+}
+
+@keyframes breadcrumbContentUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 

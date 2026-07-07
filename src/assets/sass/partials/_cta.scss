@@ -1,0 +1,153 @@
+/* ======================  Cta Section Start  ======================*/
+.cta {
+  position: relative;
+  overflow: hidden;
+
+  &__wrap {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    padding: 30px;
+    border-radius: 30px;
+    background:
+      linear-gradient(135deg, hsl(var(--base)) 0%, hsl(var(--base-two)) 100%);
+    box-shadow: 0 24px 70px hsl(var(--base) / 0.18);
+
+    &::before,
+    &::after {
+      position: absolute;
+      z-index: -1;
+      border-radius: 50%;
+      background: hsl(var(--white) / 0.12);
+      content: "";
+    }
+
+    &::before {
+      width: 260px;
+      height: 260px;
+      right: -85px;
+      top: -100px;
+    }
+
+    &::after {
+      width: 190px;
+      height: 190px;
+      left: 45%;
+      bottom: -105px;
+    }
+
+    @include lg-screen {
+      padding: 55px 40px;
+    }
+
+    @include msm-screen {
+      padding: 40px 24px;
+      border-radius: 20px;
+    }
+  }
+
+  &__subtitle {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: hsl(var(--white) / 0.86);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    max-width: 760px;
+    margin-bottom: 18px;
+    color: hsl(var(--white));
+    font-size: 44px;
+    line-height: 1.18;
+    font-weight: 800;
+
+    @include lg-screen {
+      font-size: 38px;
+    }
+
+    @include msm-screen {
+      font-size: 30px;
+    }
+  }
+
+  &__desc {
+    max-width: 620px;
+    margin-bottom: 34px;
+    color: hsl(var(--white) / 0.82);
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  &__btns {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  &__outline-btn {
+    color: hsl(var(--white)) !important;
+    border-color: hsl(var(--white) / 0.65);
+    background: transparent;
+
+    &:hover {
+      color: hsl(var(--base)) !important;
+      border-color: hsl(var(--white)) !important;
+      background: hsl(var(--white)) !important;
+    }
+  }
+
+  &__info {
+    display: grid;
+    gap: 18px;
+    max-width: 380px;
+    margin-left: auto;
+
+    @include lg-screen {
+      max-width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  &__info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid hsl(var(--white) / 0.22);
+    border-radius: 18px;
+    background: hsl(var(--white) / 0.12);
+    backdrop-filter: blur(10px);
+
+    h5 {
+      margin-bottom: 6px;
+      color: hsl(var(--white));
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    p {
+      margin-bottom: 0;
+      color: hsl(var(--white) / 0.78);
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  }
+
+  &__info-icon {
+    width: 54px;
+    height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    color: hsl(var(--base));
+    background: hsl(var(--white));
+    font-size: 22px;
+  }
+}
+/* ======================  Cta Section End  ======================*/
