@@ -1,0 +1,91 @@
+@@include('../partials/_template-top.html')
+
+<main>
+  <section class="account">
+    <div class="container-fluid p-0">
+      <div class="account__wrap">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="account__thumb">
+              <img src="assets/images/login.png" alt="image">
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="account__form-area">
+              <div class="account__form-card">
+                <div class="account__form-heading">
+                    <a href="index.html" class="login__logo"><img src="assets/images/logo/logo.png" alt="image"></a>
+                  <h2 class="account__form-title">Create Account</h2>
+                  <p class="account__form-desc">Start your application and manage your loan journey.</p>
+                </div>
+
+                <form>
+                  <div class="row gy-3">
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">First Name</label>
+                      <input type="text" class="form-control account__field" placeholder="First name">
+                    </div>
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">Last Name</label>
+                      <input type="text" class="form-control account__field" placeholder="Last name">
+                    </div>
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">Email Address</label>
+                      <input type="email" class="form-control account__field" placeholder="Enter your email">
+                    </div>
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">Phone Number</label>
+                      <input type="text" class="form-control account__field" placeholder="Phone number">
+                    </div>
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">Password</label>
+                      <div class="password__field">
+                        <input type="password" class="form-control account__field" placeholder="Password">
+                        <span class="password-show-hide account__password-toggle">
+                          <i class="fa-regular fa-eye open-eye-icon"></i>
+                          <i class="fa-regular fa-eye-slash close-eye-icon"></i>
+                        </span>
+                      </div>
+                    </div>
+                    <div class="col-sm-6">
+                      <label class="form-label account__label">Confirm Password</label>
+                      <div class="password__field">
+                        <input type="password" class="form-control account__field" placeholder="Confirm password">
+                        <span class="password-show-hide account__password-toggle">
+                          <i class="fa-regular fa-eye open-eye-icon"></i>
+                          <i class="fa-regular fa-eye-slash close-eye-icon"></i>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="account__form-meta">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="termsAgree">
+                      <label class="form-check-label account__remember" for="termsAgree">I agree with terms & conditions</label>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn--base pill account__submit">Create Account</button>
+                </form>
+
+                <div class="account__divider"><span class="account__divider-text">or continue with</span></div>
+                <div class="account__social">
+                  <a href="#" class="account__social-btn"><i class="fa-brands fa-google"></i> Google</a>
+                  <a href="#" class="account__social-btn"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+                </div>
+
+                <p class="account__signup">
+                  Already have an account? <a href="login.html" class="account__signup-link">Sign in</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+@@include('../partials/_template-bottom.html')

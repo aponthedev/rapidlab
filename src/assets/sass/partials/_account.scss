@@ -1,0 +1,358 @@
+/* ====================== Account Section Start ====================== */
+.account {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  background:
+    linear-gradient(135deg, hsl(var(--base) / 0.08), hsl(var(--base-two) / 0.03)),
+    hsl(var(--white));
+
+    &__thumb{
+        height: 100%;
+        width: 100%;
+
+        @include md-screen{
+            display: none;
+        }
+
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    }
+
+  &__wrap {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: hsl(var(--white));
+
+    > .row {
+      min-height: 100vh;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 58px;
+    color: hsl(var(--white));
+    background:
+      linear-gradient(135deg, hsl(var(--base) / 0.92), hsl(var(--base-two) / 0.92)),
+      url("../images/breadcrumb-bg.png") center / cover no-repeat;
+
+    &::before {
+      position: absolute;
+      right: -90px;
+      bottom: -90px;
+      z-index: -1;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: hsl(var(--white) / 0.1);
+      content: "";
+      animation: accountShapeFloat 6s ease-in-out infinite;
+    }
+
+    // &::after {
+    //   position: absolute;
+    //   inset: 0;
+    //   z-index: -1;
+    //   background-image:
+    //     linear-gradient(90deg, hsl(var(--white) / 0.06) 1px, transparent 1px),
+    //     linear-gradient(180deg, hsl(var(--white) / 0.06) 1px, transparent 1px);
+    //   background-size: 46px 46px;
+    //   content: "";
+    //   mask-image: linear-gradient(180deg, hsl(var(--black)) 0%, transparent 76%);
+    // }
+
+    @include md-screen {
+      min-height: auto;
+      padding: 42px;
+    }
+
+    @include msm-screen {
+      padding: 34px 24px;
+    }
+  }
+
+  &__logo {
+    display: inline-block;
+    max-width: 172px;
+    margin-bottom: 44px;
+
+    @include md-screen {
+      margin-bottom: 38px;
+    }
+  }
+
+  &__logo-img {
+    width: 100%;
+    display: block;
+  }
+
+  &__subtitle {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: hsl(var(--white) / 0.82);
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  &__title {
+   
+    margin-bottom: 18px;
+    color: hsl(var(--white));
+    font-size: 44px;
+    line-height: 1.16;
+    font-weight: 800;
+
+    @include md-screen {
+      font-size: 36px;
+    }
+
+    @include msm-screen {
+      font-size: 30px;
+    }
+  }
+
+  &__desc {
+    max-width: 540px;
+    margin-bottom: 34px;
+    color: hsl(var(--white) / 0.82);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  &__trust {
+    max-width: 420px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    border: 1px solid hsl(var(--white) / 0.14);
+    border-radius: 16px;
+    background: hsl(var(--white) / 0.1);
+  }
+
+  &__trust-icon {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    color: hsl(var(--base));
+    background: hsl(var(--white));
+    font-size: 18px;
+  }
+
+  &__trust-text {
+    margin-bottom: 0;
+    color: hsl(var(--white) / 0.82);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.6;
+  }
+
+  &__form-area {
+    height: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 58px;
+
+    @include md-screen {
+      min-height: auto;
+      padding: 42px;
+    }
+
+    @include msm-screen {
+      padding: 34px 22px;
+    }
+  }
+
+  &__form-card {
+    width: 100%;
+       max-width: 540px;
+  }
+
+  &__form-heading {
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  &__form-title {
+    margin-bottom: 8px;
+    color: hsl(var(--heading-color));
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  &__form-desc {
+    margin-bottom: 0;
+    color: hsl(var(--body-color) / 0.72);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  &__label {
+    color: hsl(var(--heading-color));
+    font-weight: 700;
+  }
+
+  &__field {
+    border-color: hsl(var(--black) / 0.1);
+    color: hsl(var(--body-color)) !important;
+    background: hsl(var(--white));
+
+    &::placeholder {
+      color: hsl(var(--body-color) / 0.48);
+    }
+
+    &:focus {
+      border-color: hsl(var(--base));
+      color: hsl(var(--body-color)) !important;
+      background: hsl(var(--white));
+    }
+  }
+
+  &__password-toggle {
+    color: hsl(var(--body-color) / 0.58);
+  }
+
+  &__form-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 20px 0 26px;
+
+    @include msm-screen {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 12px;
+    }
+  }
+
+  &__remember {
+    color: hsl(var(--body-color) / 0.72);
+    font-size: 14px;
+  }
+
+  &__forgot {
+    color: hsl(var(--base));
+    font-size: 14px;
+    font-weight: 700;
+
+    &:hover {
+      color: hsl(var(--base-two));
+    }
+  }
+
+  &__submit {
+    width: 100%;
+  }
+
+  &__divider {
+    position: relative;
+    margin: 28px 0;
+    text-align: center;
+
+    &::before {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 100%;
+      height: 1px;
+      background: hsl(var(--black) / 0.08);
+      content: "";
+    }
+  }
+
+  &__divider-text {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    padding: 0 14px;
+    color: hsl(var(--body-color) / 0.56);
+    background: hsl(var(--white));
+    font-size: 14px;
+  }
+
+  &__social {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    @include msm-screen {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__social-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid hsl(var(--black) / 0.1);
+    border-radius: 40px;
+    color: hsl(var(--heading-color));
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.3s;
+
+    &:hover {
+      color: hsl(var(--base));
+      border-color: hsl(var(--base) / 0.28);
+      background: hsl(var(--base) / 0.06);
+    }
+  }
+
+  &__signup {
+    margin: 24px 0 0;
+    color: hsl(var(--body-color) / 0.72);
+    font-size: 15px;
+    text-align: center;
+  }
+
+  &__signup-link {
+    color: hsl(var(--base));
+    font-weight: 800;
+
+    &:hover {
+      color: hsl(var(--base-two));
+    }
+  }
+}
+
+@keyframes accountShapeFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-16px);
+  }
+}
+
+.login__logo{
+    max-width: 200px;
+    margin-bottom: 15px;
+}
+
+/* ====================== Account Section End ====================== */
