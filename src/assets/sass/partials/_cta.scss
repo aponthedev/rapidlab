@@ -2,6 +2,7 @@
 .cta {
   position: relative;
   overflow: hidden;
+  background-color: hsl(var(--black) / 0.03);
 
   &__wrap {
     position: relative;

@@ -195,3 +195,11 @@
     -webkit-text-fill-color: transparent;
     font-family: var(--custom-font)!important;
 }
+
+.custom__card{
+    background-color: hsl(var(--black) / 0.03);
+    border: 1px solid hsl(var(--border-color));
+    border-radius: 24px;
+    padding: 24px;
+    
+}

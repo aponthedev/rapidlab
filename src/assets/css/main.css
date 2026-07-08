@@ -743,6 +743,13 @@ button:focus {
     font-family: var(--custom-font) !important;
 }
 
+.custom__card {
+    background-color: hsl(var(--black)/0.03);
+    border: 1px solid hsl(var(--border-color));
+    border-radius: 24px;
+    padding: 24px;
+}
+
 /* ================================= Background Color Css Start =========================== */
 .bg--base {
     background-color: hsl(var(--base)) !important;
@@ -2511,21 +2518,21 @@ label.required:after {
     width: 100%;
     padding: 14px 18px;
     background-color: transparent;
-    border: 1px solid hsl(var(--white)/0.4);
-    color: hsl(var(--white));
+    border: 1px solid hsl(var(--border-color));
+    color: hsl(var(--black)/0.5);
     line-height: 1;
 }
 
 .form-control::placeholder {
-    color: hsl(var(--white)/0.6);
+    color: hsl(var(--black)/0.6);
     font-size: 14px;
 }
 
 .form-control:focus {
-    border-color: hsl(var(--white));
+    border-color: hsl(var(--base));
     box-shadow: none;
     background-color: transparent;
-    color: hsl(var(--white));
+    color: hsl(var(--black));
 }
 
 .form-control:disabled, .form-control[readonly] {
@@ -4867,6 +4874,7 @@ input[type=number] {
 
 .recent__blog__title h4 {
     margin-bottom: 0;
+    font-size: 20px;
     font-weight: 500;
     line-height: 1;
 }
@@ -4920,6 +4928,13 @@ input[type=number] {
 
 .recent__blog__single h6 {
     margin-bottom: 4px;
+}
+
+.recent__blog__single h6 a {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
 }
 
 .recent__blog__single p {
@@ -6450,6 +6465,7 @@ input[type=number] {
 .cta {
     position: relative;
     overflow: hidden;
+    background-color: hsl(var(--black)/0.03);
 }
 
 .cta__wrap {
@@ -8530,9 +8546,10 @@ input[type=number] {
 .blog__card {
     background-color: hsl(var(--black)/0.04);
     border-radius: 24px;
-    padding: 14px;
+    padding: 20px;
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    height: 100%;
 }
 
 .blog__card:hover .blog__thumb img {
@@ -8608,19 +8625,6 @@ input[type=number] {
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     color: inherit;
-}
-
-.blog__content__title a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 100%;
-    height: 2px;
-    background-color: hsl(var(--base));
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform 0.3s ease;
 }
 
 .blog__content__title a:hover::after {
