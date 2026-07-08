@@ -85,6 +85,19 @@
 
   //============================ Offcanvas Js End ==============================
 
+  //============================ Dashboard Sidebar Js Start ====================
+  $(document).on('click', '[data-toggle="offcanvas-sidebar"]', function () {
+    var target = $(this).data('target') || '#dashboard-sidebar';
+    $(target).addClass('show');
+    $('.overlay').addClass('active');
+  });
+
+  $(document).on('click', '.dashboard-sidebar__close, .overlay', function () {
+    $('.dashboard-sidebar').removeClass('show');
+    $('.overlay').removeClass('active');
+  });
+  //============================ Dashboard Sidebar Js End ======================
+
 
   // ========================== Add Attribute For Bg Image Js Start =====================
   $('.bg--img').css('background-image', function () {
