@@ -79,6 +79,12 @@
 
         .offcanvas__menu ul {
             li {
+                &:last-child {
+                    a {
+                        border-bottom: 0;
+                    }
+                }
+
                 a {
                     position: relative;
                     display: block;

@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>wStacks - Frontend Starter Pack</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Magnific Popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader__text" data-text="Rapidlab"></div>
+</div>
+<!--==================== Preloader End ====================-->
+
+
+  <!-- ==================== Scroll to Top Start ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End ==================== -->
+
+
+  <!--==========================  Overlay Start  ==========================-->
+  <div class="overlay"></div>
+  <!--==========================  Overlay End  ==========================-->
+<!--==========================  Offcanvas Section Start  ==========================-->
+<div class="offcanvas__area">
+  <div class="offcanvas__topbar">
+    <a href="index.html"
+      ><img src="assets/images/logo/logo.png" alt="logo"
+    /></a>
+    <span class="menu__close"><i class="las la-times"></i></span>
+  </div>
+  <div class="offcanvas__main">
+    <div class="offcanvas__widgets">
+      <div class="offcanvas__language">
+        <div class="dropdown">
+          <div
+            role="button"
+            class="dropdown-toggle"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <div class="language__item">
+              <img src="assets/images/english.png" alt="image" />
+              <p>English</p>
+            </div>
+          </div>
+          <ul class="dropdown-menu">
+            <li>
+              <div class="language__item dropdown-item">
+                <img src="assets/images/english.png" alt="image" />
+                <p>English</p>
+              </div>
+            </li>
+            <li>
+              <div class="language__item dropdown-item">
+                <img src="assets/images/bangla.png" alt="image" />
+                <p>Bangla</p>
+              </div>
+            </li>
+            <li>
+              <div class="language__item dropdown-item">
+                <img src="assets/images/hindi.png" alt="image" />
+                <p>Hindi</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="offcanvas__login">
+        <a href="#" class="btn btn--base pill">Sign in</a>
+      </div>
+    </div>
+    <div class="offcanvas__menu">
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!--==========================  Offcanvas Section End  ==========================-->
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header__area">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="header__main">
+          <div class="header__logo">
+            <a href="index.html"
+              ><img src="assets/images/logo/logo.png" alt="logo"
+            /></a>
+          </div>
+          <div class="header__menu">
+            <ul>
+              <li><a href="#" class="active">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="header__widgets">
+            <div class="dropdown">
+              <div
+                role="button"
+                class="dropdown-toggle"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <div class="language__item">
+                  <img src="assets/images/english.png" alt="image" />
+                  <p>English</p>
+                </div>
+              </div>
+              <ul class="dropdown-menu">
+                <li>
+                  <div class="language__item dropdown-item">
+                    <img src="assets/images/english.png" alt="image" />
+                    <p>English</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="language__item dropdown-item">
+                    <img src="assets/images/bangla.png" alt="image" />
+                    <p>Bangla</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="language__item dropdown-item">
+                    <img src="assets/images/hindi.png" alt="image" />
+                    <p>Hindi</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="header__login">
+              <a href="login.html" class="btn btn--base pill">Sign in</a>
+              <!-- <div class="dropdown">
+                                <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Account
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Dashboard</a></li>
+                                    <li><a class="dropdown-item" href="#">Logout</a></li>
+                                </ul>
+                            </div> -->
+            </div>
+          </div>
+          <span class="menu__open"><i class="fa-solid fa-bars"></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<main>
+  <!-- ==================== Breadcrumb Start Here ==================== -->
+<section class="breadcrumb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="breadcrumb__wrapper">
+                    <h2 class="breadcrumb__title">Plan</h2>
+                    <ul class="breadcrumb__list">
+                        <li class="breadcrumb__item"><a href="index.html" class="breadcrumb__link">Home</a></li>
+                        <li class="breadcrumb__item"><span class="breadcrumb__item-dot"></span></li>
+                        <li class="breadcrumb__item"><span class="breadcrumb__item-text">Plan</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Breadcrumb End Here ==================== -->
+
+
+  <!--==========================  plan Section Start  ==========================-->
+
+  <div class="plan py-60">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <!-- Tabs -->
+          <ul
+            class="nav nav-pills justify-content-center mb-4 custom--tab"
+            id="loan-tab"
+            role="tablist"
+          >
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="land-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#land"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                Land
+              </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="home-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#home"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Home
+              </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="car-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#car"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Car Loan
+              </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="education-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#education"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Education
+              </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="agriculture-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#agriculture"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                Agriculture
+              </button>
+            </li>
+          </ul>
+
+          <!-- Tab Content -->
+          <div class="tab-content" id="loan-tabContent">
+            <div
+              class="tab-pane fade show active"
+              id="land"
+              role="tabpanel"
+              aria-labelledby="land-tab"
+            >
+              <div class="row gy-4">
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Construction Loan</h3>
+                        <p class="plan__card__subtitle">Most Elegant</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>5%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/construction-loan.png"
+                        alt="Construction loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$100,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$500,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">15%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">7</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Agricultural Land</h3>
+                        <p class="plan__card__subtitle">General</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>5%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/agricultural-land.png"
+                        alt="Agricultural land"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$1,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$5,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">7%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">15</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Commercial Land</h3>
+                        <p class="plan__card__subtitle">Popular</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>50%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/commercial-land.png"
+                        alt="Commercial land"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$5,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$15,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">5%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">30</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-12">
+                  <div class="plan__btn mt-4 text-center">
+                    <a href="#" class="btn btn--base pill">View All Plans</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="home"
+              role="tabpanel"
+              aria-labelledby="home-tab"
+            >
+              <div class="row gy-4">
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Home Purchase</h3>
+                        <p class="plan__card__subtitle">Family Choice</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>8%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/home-loan.png"
+                        alt="Home loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$20,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$250,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">10%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">24</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Apartment Loan</h3>
+                        <p class="plan__card__subtitle">Urban Living</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>7%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/home-loan.png"
+                        alt="Apartment loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$30,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$300,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">9%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">36</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Home Renovation</h3>
+                        <p class="plan__card__subtitle">Flexible</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>6%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/home-loan.png"
+                        alt="Home renovation loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$5,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$75,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">8%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">18</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-12">
+                  <div class="plan__btn mt-4 text-center">
+                    <a href="#" class="btn btn--base pill">View All Plans</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="car"
+              role="tabpanel"
+              aria-labelledby="car-tab"
+            >
+              <div class="row gy-4">
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">New Car Loan</h3>
+                        <p class="plan__card__subtitle">Fast Drive</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>9%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/car-loan.png"
+                        alt="Car loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$10,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$80,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">12%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">24</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Used Car Loan</h3>
+                        <p class="plan__card__subtitle">Budget Friendly</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>11%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/car-loan.png"
+                        alt="Used car loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$5,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$45,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">14%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">18</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Electric Car Loan</h3>
+                        <p class="plan__card__subtitle">Eco Smart</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>8%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/car-loan.png"
+                        alt="Electric car loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$15,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$90,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">10%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">30</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-12">
+                  <div class="plan__btn mt-4 text-center">
+                    <a href="#" class="btn btn--base pill">View All Plans</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="education"
+              role="tabpanel"
+              aria-labelledby="education-tab"
+            >
+              <div class="row gy-4">
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">University Loan</h3>
+                        <p class="plan__card__subtitle">Student Plan</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>4%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/education-loan.png"
+                        alt="Education loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$2,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$50,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">6%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">24</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Study Abroad</h3>
+                        <p class="plan__card__subtitle">Global Path</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>6%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/education-loan.png"
+                        alt="Study abroad loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$10,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$120,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">8%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">36</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Skill Training</h3>
+                        <p class="plan__card__subtitle">Career Growth</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>5%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/education-loan.png"
+                        alt="Skill training loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$1,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$25,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">7%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">12</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-12">
+                  <div class="plan__btn mt-4 text-center">
+                    <a href="#" class="btn btn--base pill">View All Plans</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="agriculture"
+              role="tabpanel"
+              aria-labelledby="agriculture-tab"
+            >
+              <div class="row gy-4">
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Crop Loan</h3>
+                        <p class="plan__card__subtitle">Seasonal</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>5%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/agriculture-loan.png"
+                        alt="Agriculture loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$1,500.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$40,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">7%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">15</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Farm Equipment</h3>
+                        <p class="plan__card__subtitle">Productive</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>6%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/agriculture-loan.png"
+                        alt="Farm equipment loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$3,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$85,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">9%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">24</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="plan__card">
+                    <div class="plan__card__heading">
+                      <div class="plan__card__heading__content">
+                        <h3 class="plan__card__title">Livestock Loan</h3>
+                        <p class="plan__card__subtitle">Rural Growth</p>
+                      </div>
+                      <div class="plan__card__rate">
+                        <h4>5%</h4>
+                        <span>Interest Rate</span>
+                      </div>
+                    </div>
+                    <div class="plan__card__thumb">
+                      <img
+                        src="assets/images/feature-plan/agriculture-loan.png"
+                        alt="Livestock loan"
+                      />
+                    </div>
+                    <ul class="plan__card__list">
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-money-bill-transfer"></i>
+                        </span>
+                        <span class="plan__card__label">Take Minimum</span>
+                        <span class="plan__card__value">$2,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-sack-dollar"></i>
+                        </span>
+                        <span class="plan__card__label">Take Maximum</span>
+                        <span class="plan__card__value">$55,000.00 USD</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-percent"></i>
+                        </span>
+                        <span class="plan__card__label">% Per Installment</span>
+                        <span class="plan__card__value">8%</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+                        <span class="plan__card__label"
+                          >Installment Interval</span
+                        >
+                        <span class="plan__card__value">30 Days</span>
+                      </li>
+                      <li>
+                        <span class="plan__card__icon">
+                          <i class="fa-solid fa-list"></i>
+                        </span>
+                        <span class="plan__card__label">Total Installment</span>
+                        <span class="plan__card__value">18</span>
+                      </li>
+                    </ul>
+                    <a href="#" class="btn btn--base w-100 pill"> Apply Now </a>
+                  </div>
+                </div>
+            
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--==========================  plan Section End  ==========================-->
+</main>
+<!--==========================  Footer Section Start  ==========================-->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__newsletter">
+      <span class="footer__newsletter-subtitle">Stay informed</span>
+      <h2 class="footer__newsletter-title">Get loan tips and smart finance updates in your inbox.</h2>
+      <form class="footer__form">
+        <input
+          type="email"
+          class="form-control"
+          placeholder="Enter your email address"
+        />
+        <button type="submit" class="btn btn--base pill">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer__main">
+      <div class="row gy-5">
+        <div class="col-xl-4 col-lg-5 col-md-7">
+          <div class="footer__about">
+            <a href="index.html" class="footer__logo">
+              <img src="assets/images/logo/logo-white.png" alt="Logo" />
+            </a>
+            <p class="footer__desc">
+              Flexible financing solutions for personal, home, education, and
+              business goals. Apply online and track your progress with ease.
+            </p>
+            <ul class="footer__social">
+              <li>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-lg-3 col-md-5 col-sm-6">
+          <div class="footer__widget">
+            <h5 class="footer__widget-title">Company</h5>
+            <ul class="footer__links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Loan Plans</a></li>
+              <li><a href="#">How It Works</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+          <div class="footer__widget">
+            <h5 class="footer__widget-title">Loan Services</h5>
+            <ul class="footer__links">
+              <li><a href="#">Home Loan</a></li>
+              <li><a href="#">Business Loan</a></li>
+              <li><a href="#">Education Loan</a></li>
+              <li><a href="#">Car Loan</a></li>
+              <li><a href="#">Agriculture Loan</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-5 col-md-6">
+          <div class="footer__widget">
+            <h5 class="footer__widget-title">Contact Us</h5>
+            <ul class="footer__contact">
+              <li>
+                <span><i class="fa-solid fa-location-dot"></i></span>
+                <p>4517 Washington Ave. Manchester, Kentucky 39495</p>
+              </li>
+              <li>
+                <span><i class="fa-solid fa-envelope"></i></span>
+                <a href="mailto:support@example.com">support@example.com</a>
+              </li>
+              <li>
+                <span><i class="fa-solid fa-phone"></i></span>
+                <a href="tel:+880123456789">+880 123 456 789</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>Copyright &copy; 2026. All Rights Reserved.</p>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<!--==========================  Footer Section End  ==========================-->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Magnific Popup Js -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- Scrollreveal Js -->
+<script src="assets/js/scrollreveal.min.js"></script>
+<!-- Swiper Js -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- Odometer Js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Select2 Js -->
+<script src="assets/js/select2.min.js"></script>
+
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>
