@@ -285,5 +285,9 @@ background-color: hsl(var(--black) / 0.02);
 
 .testimonial__slider{
   padding-top: 60px;
+
+  @include md-screen {
+    padding-top: 0;
+  }
 }
 /* ======================  Testimonial Section End  ======================*/

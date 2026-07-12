@@ -4,10 +4,22 @@
     border-radius: 6px;
     margin-bottom: 40px;
     background-color: hsl(var(--white) / 0.1);
+    gap: 8px;
+
+    @include sm-screen {
+        justify-content: flex-start !important;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        margin-left: -12px;
+        margin-right: -12px;
+        scrollbar-width: thin;
+    }
 
     .nav-item {
         border-bottom: 0;
         padding: 5px;
+        flex: 0 0 auto;
 
         .nav-link {
             color: hsl(var(--heading-color));
@@ -20,6 +32,12 @@
 
             @include lg-screen {
                 padding: 12px 15px;
+            }
+
+            @include msm-screen {
+                padding: 10px 14px;
+                font-size: 14px;
+                white-space: nowrap;
             }
 
             &.active {

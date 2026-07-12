@@ -2,32 +2,10 @@
 .banner {
   position: relative;
   z-index: 1;
- min-height: 919px;
+  min-height: 919px;
   overflow: hidden;
   padding: 170px 0 70px;
   background: hsl(var(--base) / 0.1);
-
-
-
-  &__balance{
-    max-width: 200px;
-    position: absolute;
-    left: 54px;
-    bottom: -88px;
-    z-index: 2;
-    animation: bannerBalanceFloat 5s ease-in-out infinite;
-    user-select: none;
-    pointer-events: none;
-
-    img {
-      width: 100%;
-      display: block;
-    }
-
-    &:hover {
-      animation-play-state: paused;
-    }
-  }
 
   @include lg-screen {
     min-height: auto;
@@ -35,7 +13,16 @@
   }
 
   @include md-screen {
-    padding: 130px 0 70px;
+    padding: 130px 0 64px;
+    text-align: center;
+  }
+
+  @include sm-screen {
+    padding: 112px 0 54px;
+  }
+
+  @include msm-screen {
+    padding: 104px 0 46px;
   }
 
   &::before {
@@ -45,9 +32,13 @@
     z-index: -1;
     width: 760px;
     height: 950px;
-    background: linear-gradient(135deg, transparent 0 28%, hsl(var(--base) / 0.055) 28% 45%, transparent 45% 100%);
+    background: linear-gradient(
+      135deg,
+      transparent 0 28%,
+      hsl(var(--base) / 0.055) 28% 45%,
+      transparent 45% 100%
+    );
     content: "";
-    transform: rotate(0deg);
   }
 
   &::after {
@@ -58,14 +49,49 @@
     width: 52%;
     z-index: -1;
     background:
-      linear-gradient(135deg, transparent 0 31%, hsl(var(--white) / 0.55) 31% 45%, transparent 45% 100%),
-      linear-gradient(135deg, transparent 0 62%, hsl(var(--base) / 0.045) 62% 76%, transparent 76% 100%);
+      linear-gradient(
+        135deg,
+        transparent 0 31%,
+        hsl(var(--white) / 0.55) 31% 45%,
+        transparent 45% 100%
+      ),
+      linear-gradient(
+        135deg,
+        transparent 0 62%,
+        hsl(var(--base) / 0.045) 62% 76%,
+        transparent 76% 100%
+      );
     content: "";
+  }
+
+  @include md-screen {
+    &::before {
+      right: -420px;
+      width: 680px;
+      opacity: 0.7;
+    }
+
+    &::after {
+      width: 100%;
+      opacity: 0.45;
+    }
+  }
+
+  @include sm-screen {
+    &::before,
+    &::after {
+      display: none;
+    }
   }
 
   &__content {
     position: relative;
     z-index: 2;
+
+    @include md-screen {
+      max-width: 720px;
+      margin: 0 auto;
+    }
   }
 
   &__bg {
@@ -84,76 +110,28 @@
     }
   }
 
-  &__title {
-    max-width: 690px;
-    font-size: 72px;
-    line-height: 1.12;
-    margin-bottom: 22px;
-    font-weight: 800;
-    color: hsl(var(--heading-color));
-
-    @include xl-screen {
-      font-size: 54px;
-    }
-  
-    @include md-screen {
-      font-size: 50px;
-    }
-    @include sm-screen {
-      font-size: 40px;
-    }
-    @include msm-screen {
-      font-size: 30px;
-    }
-  }
-
-  &__title-word {
-    display: inline-block;
-    overflow: visible;
-    width: auto;
-    max-width: max-content;
-    background-image: linear-gradient(177deg, hsl(var(--base-two)) 0%, hsl(var(--base)) 100%);
-    color: hsl(var(--base));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    border-right: 0;
-    white-space: nowrap;
-    animation: none;
-  }
-
-  &__desc {
-    font-size: 16px;
-    color: hsl(var(--body-color));
-    max-width: 600px;
-    margin-bottom: 46px;
-    line-height: 1.65;
-  }
-
-  &__btns {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-
-  &__outline-btn {
-    color: hsl(var(--base)) !important;
-    border-color: hsl(var(--base));
-    background: hsl(var(--white));
-
-    &:hover {
-      color: hsl(var(--white)) !important;
-      border-color: hsl(var(--base)) !important;
-      background: hsl(var(--base)) !important;
-    }
-  }
-
   &__customers {
     display: flex;
     align-items: center;
     gap: 30px;
     margin-top: 52px;
+
+    @include md-screen {
+      justify-content: center;
+      margin-top: 0;
+    }
+
+    @include msm-screen {
+      gap: 18px;
+    }
+
+    @include xsm-screen {
+      align-items: flex-start;
+      flex-direction: column;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
   }
 
   &__customers-images {
@@ -187,6 +165,10 @@
     align-items: end;
     column-gap: 10px;
 
+    @include xsm-screen {
+      justify-items: start;
+    }
+
     h5 {
       margin-bottom: 0;
       font-size: 18px;
@@ -212,6 +194,116 @@
     font-size: 15px;
   }
 
+  &__title {
+    max-width: 690px;
+    font-size: 72px;
+    line-height: 1.12;
+    margin-bottom: 22px;
+    font-weight: 800;
+    color: hsl(var(--heading-color));
+
+    @include xl-screen {
+      font-size: 50px;
+    }
+
+    @include md-screen {
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 48px;
+    }
+
+    @include sm-screen {
+      font-size: 40px;
+    }
+
+    @include msm-screen {
+      font-size: 34px;
+    }
+
+    @include xsm-screen {
+      font-size: 30px;
+    }
+  }
+
+  &__title-word {
+    display: inline-block;
+    overflow: visible;
+    width: auto;
+    max-width: max-content;
+    background-image: linear-gradient(
+      177deg,
+      hsl(var(--base-two)) 0%,
+      hsl(var(--base)) 100%
+    );
+    color: hsl(var(--base));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-right: 0;
+    white-space: nowrap;
+    animation: none;
+  }
+
+  &__desc {
+    font-size: 16px;
+    color: hsl(var(--body-color));
+    max-width: 600px;
+    margin-bottom: 46px;
+    line-height: 1.65;
+
+    @include md-screen {
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 32px;
+    }
+
+    @include msm-screen {
+      font-size: 15px;
+      margin-bottom: 26px;
+    }
+  }
+
+  &__btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    @include md-screen {
+      justify-content: center;
+    }
+
+    @include msm-screen {
+      gap: 12px;
+
+      .btn {
+        min-width: 160px;
+      }
+    }
+
+    @include xsm-screen {
+      align-items: stretch;
+      flex-direction: column;
+
+      .btn {
+        width: 100%;
+      }
+    }
+  }
+
+  &__outline-btn {
+    color: hsl(var(--base)) !important;
+    border-color: hsl(var(--base));
+    background: hsl(var(--white));
+
+    &:hover {
+      color: hsl(var(--white)) !important;
+      border-color: hsl(var(--base)) !important;
+      background: hsl(var(--base)) !important;
+    }
+  }
+
   &__visual {
     position: relative;
     min-height: 620px;
@@ -219,14 +311,20 @@
     margin-left: auto;
 
     @include lg-screen {
+      max-width: 600px;
+      min-height: 560px;
       margin: 0 auto;
-      min-height: 600px;
+    }
+
+    @include md-screen {
+      max-width: 560px;
+      min-height: 500px;
+      margin-top: 6px;
     }
 
     @include sm-screen {
+      max-width: 460px;
       min-height: auto;
-      display: grid;
-      gap: 18px;
     }
 
     &::before {
@@ -235,17 +333,34 @@
   }
 
   &__person {
-position: absolute;
+    position: absolute;
     right: 0;
     bottom: -129px;
     width: 615px;
     z-index: 2;
 
+    @include lg-screen {
+      bottom: -84px;
+      width: 540px;
+    }
+
+    @include md-screen {
+      left: 50%;
+      right: auto;
+      bottom: -62px;
+      width: 500px;
+      transform: translateX(-50%);
+    }
+
     @include sm-screen {
       position: relative !important;
-      width: 100% !important;
+      left: auto;
       right: auto;
       bottom: auto;
+      width: 100% !important;
+      max-width: 430px;
+      margin: 0 auto;
+      transform: none;
     }
 
     img {
@@ -254,39 +369,194 @@ position: absolute;
     }
   }
 
-  &__info {
-    &-icon {
+  &__card {
+    max-width: 200px;
+    position: absolute;
+    right: 0;
+    top: 70px;
+    z-index: 3;
+    animation: bannerCardFloat 4.5s ease-in-out infinite;
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    &:hover {
+      animation-play-state: paused;
+    }
+
+    @include lg-screen {
+      max-width: 170px;
+      right: 14px;
+    }
+
+    @include md-screen {
+      max-width: 150px;
+      right: 40px;
+      top: 42px;
+    }
+
+    @include sm-screen {
+      max-width: 32%;
+      right: 8px;
+      top: 8%;
+    }
+
+    @include xsm-screen {
+      max-width: 35%;
+    }
+  }
+
+  &__balance {
+    max-width: 200px;
+    position: absolute;
+    left: 54px;
+    bottom: -88px;
+    z-index: 3;
+    animation: bannerBalanceFloat 5s ease-in-out infinite;
+    user-select: none;
+    pointer-events: none;
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    &:hover {
+      animation-play-state: paused;
+    }
+
+    @include lg-screen {
+      max-width: 170px;
+      left: 20px;
+      bottom: -54px;
+    }
+
+    @include md-screen {
+      max-width: 150px;
+      left: 38px;
+      bottom: -34px;
+    }
+
+    @include sm-screen {
+      max-width: 34%;
+      left: 8px;
+      bottom: 2%;
+    }
+
+    @include xsm-screen {
+      max-width: 38%;
+    }
+  }
+
+  &__footer {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+
+    @include md-screen {
+      justify-content: center;
+      margin-top: 32px;
+    }
+
+    @include msm-screen {
+      display: grid;
+      grid-template-columns: 1fr;
+      width: 100%;
+      max-width: 330px;
+      margin-left: auto;
+      margin-right: auto;
+      gap: 14px;
+    }
+
+    &__item {
       display: flex;
       align-items: center;
-      font-size: 20px;
-      color: hsl(var(--white));
-      gap: 10px;
+      gap: 8px;
+      border-right: 1px solid hsl(var(--base));
+      padding-right: 20px;
 
-      svg {
-        width: 24px;
-        height: 24px;
+      &:last-child {
+        border-right: none;
+        padding-right: 0;
+      }
+
+      @include md-screen {
+        text-align: left;
+      }
+
+      @include msm-screen {
+        justify-content: flex-start;
+        padding-right: 0;
+        padding-bottom: 14px;
+        border-right: 0;
+        border-bottom: 1px solid hsl(var(--black) / 0.08);
+
+        &:last-child {
+          padding-bottom: 0;
+          border-bottom: 0;
+        }
       }
     }
 
-    &__title {
-      color: hsl(var(--white));
-      font-size: 18px;
-      font-weight: 600;
-    }
+    &__icon {
+      flex: 0 0 auto;
+      color: hsl(var(--base));
+      width: 40px;
+      height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
 
-    &-item {
-      display: flex;
-      align-items: start;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
+      svg {
+        height: 48px;
+        width: 48px;
+      }
 
-    &__link{
-        color: hsl(var(--white));
+      &::before {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        line-height: 1;
 
-        &:hover{
-            color: hsl(var(--white) / .8);
+        display: none;
+
+        @include msm-screen {
+          font-size: 30px;
         }
+      }
+    }
+
+    &__item:nth-child(1) &__icon::before {
+      content: "\f0e7";
+    }
+
+    &__item:nth-child(2) &__icon::before {
+      content: "\f021";
+    }
+
+    &__item:nth-child(3) &__icon::before {
+      content: "\f3ed";
+    }
+
+    &__title {
+      font-size: 18px;
+      font-weight: 800;
+      color: hsl(var(--heading-color));
+      margin-bottom: 0;
+
+      @include msm-screen {
+        font-size: 16px;
+      }
+    }
+
+    &__desc {
+      font-size: 14px;
+      color: hsl(var(--body-color));
+      margin-bottom: 0;
     }
   }
 }
@@ -338,25 +608,6 @@ position: absolute;
     transform: translateY(-16px) rotate(-3deg);
   }
 }
-/* ======================  Banner Section End  ======================*/
-
-.banner__card{
-      max-width: 200px;
-      position: absolute;
-      right: 0;
-      top: 70px;
-      z-index: 1;
-      animation: bannerCardFloat 4.5s ease-in-out infinite;
-
-      img {
-        width: 100%;
-        display: block;
-      }
-
-      &:hover {
-        animation-play-state: paused;
-      }
-}
 
 @keyframes bannerCardFloat {
   0%,
@@ -368,48 +619,4 @@ position: absolute;
     transform: translateY(-18px) rotate(3deg);
   }
 }
-
-
-.banner__footer{
-display:inline-flex;
-
-align-items: center;
-gap: 20px;
-margin-top: 40px;
-
-
-  &__item{
-    display: flex;
-    align-items: center;
-    gap: 8px;
-
-border-right: 1px solid hsl(var(--base));
-padding-right: 20px;
-
-
-&:last-child{
-  border-right: none;
-  padding-right: 0px;
-}
-  }
-
-  &__icon{
-    color: hsl(var(--black));
-    svg{
-      width: 40px;
-      height: 40px;
-    }
-  }
-  &__title{
-    font-size: 18px;
-    font-weight: 800;
-    color: hsl(var(--heading-color));
-    margin-bottom: 0px;
-  }
-
-  &__desc{
-    font-size: 14px;
-    color: hsl(var(--body-color));
-    margin-bottom: 0px;
-  }
-}
+/* ======================  Banner Section End  ======================*/

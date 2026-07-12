@@ -78,14 +78,19 @@
 
 @media screen and (max-width: 991px) {
     .about__odometer {
-        right: 70px;
+        right: 170px;
+    }
+}
+@media screen and (max-width: 895px) {
+    .about__odometer {
+        right: 100px;
     }
 }
 
 @media screen and (max-width: 575px) {
     .about__odometer {
         top: 12px;
-        right: 15px;
+        right: 50px;
         min-width: 118px;
         padding: 12px 14px;
 
@@ -166,12 +171,21 @@
     font-size: 18px;
     color: hsl(var(--heading-color));
     margin-bottom: 0px;
+
+    @include msm-screen{
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
 }
 
 .about__item__desc {
     font-size: 16px;
     color: hsl(var(--black)/0.82);
     margin-bottom: 0;
+
+    @include msm-screen{
+        font-size: 14px;
+    }
 }
 
 
@@ -195,5 +209,15 @@
 
     .about .section-heading h2 svg {
         width: 160px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+      .about .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about__item{
+        flex-direction: column;
     }
 }

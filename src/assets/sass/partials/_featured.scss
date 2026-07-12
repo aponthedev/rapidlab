@@ -10,6 +10,10 @@
     overflow: hidden;
     transition: 0.3s;
 
+    @include md-screen{
+        padding: 20px;
+    }
+
     &::before,
     &::after{
         content: "";
@@ -71,11 +75,32 @@
         position: relative;
         z-index: 1;
 
+        @include md-screen {
+            width: 60px;
+            height: 60px;
+        }
+
+
+        @include msm-screen {
+            width: 50px;
+            height: 50px;
+        }
+
         i,
         svg{
             width: 40px;
             height: 40px;
             transition: transform 0.3s ease;
+
+            @include md-screen {
+                width: 30px;
+                height: 30px;
+            }
+
+            @include msm-screen {
+                width: 25px;
+                height: 25px;
+            }
         }
 
         i{
@@ -83,6 +108,14 @@
             align-items: center;
             justify-content: center;
             font-size: 28px;
+
+            @include md-screen {
+                font-size: 22px;
+            }
+
+            @include msm-screen {
+                font-size: 18px;
+            }
         }
     }
 
@@ -93,6 +126,14 @@
         margin-bottom: 10px;
         position: relative;
         z-index: 1;
+
+        @include md-screen {
+            font-size: 20px;
+        }
+
+        @include msm-screen {
+            font-size: 18px;
+        }
     }
 
     &__desc{
@@ -101,6 +142,10 @@
         margin-bottom: 0;
         position: relative;
         z-index: 1;
+
+        @include md-screen {
+            font-size: 14px;
+        }
     }
 }
 }

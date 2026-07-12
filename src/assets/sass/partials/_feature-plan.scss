@@ -1,5 +1,21 @@
 /* ======================  Feature-plan Section Start  ======================*/
+.feature-plan {
+  overflow: hidden;
 
+  .tab-pane {
+    .row > .col-lg-4 {
+      @include md-screen {
+        flex: 0 0 50%;
+        max-width: 50%;
+      }
+
+      @include sm-screen {
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
+    }
+  }
+}
 
 .plan__card {
   padding: 14px;
@@ -9,8 +25,17 @@
   border: 1px solid hsl(var(--black) / 0.04);
   transition: 0.4s ease;
 
+  @include md-screen {
+    height: 100%;
+  }
+
+  @include sm-screen {
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
   @include msm-screen {
-    padding: 20px;
+    padding: 16px;
     border-radius: 16px;
   }
 
@@ -20,6 +45,11 @@
     justify-content: space-between;
     gap: 16px;
     margin-bottom: 14px;
+
+    @include xsm-screen {
+      flex-direction: column;
+      gap: 12px;
+    }
   }
 
   &__title {
@@ -30,7 +60,7 @@
     color: hsl(var(--heading-color));
 
     @include msm-screen {
-      font-size: 22px;
+      font-size: 18px;
     }
   }
 
@@ -39,6 +69,10 @@
     font-size: 16px;
     font-weight: 600;
     color: hsl(var(--black) / 0.72);
+
+    @include msm-screen {
+      font-size: 14px;
+    }
   }
 
   &__rate {
@@ -49,7 +83,16 @@
     text-align: center;
     background: hsl(var(--white));
     border: 1px solid hsl(var(--black) / 0.05);
-   
+
+    @include xsm-screen {
+      width: 100%;
+      min-width: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      text-align: left;
+    }
 
     h4 {
       margin-bottom: 5px;
@@ -77,12 +120,34 @@
     border-bottom: 1px dashed hsl(var(--black) / 0.12);
     overflow: hidden;
 
+    @include lg-screen {
+      min-height: 220px;
+    }
+
+    @include md-screen {
+      min-height: 240px;
+    }
+
+    @include sm-screen {
+      min-height: 220px;
+      margin-bottom: 22px;
+    }
+
+    @include msm-screen {
+      min-height: 190px;
+    }
+
     img {
       width: 100%;
+      max-height: 240px;
 
       object-fit: contain;
       display: block;
       transition: 0.45s ease;
+
+      @include msm-screen {
+        max-height: 180px;
+      }
     }
   }
 
@@ -100,11 +165,21 @@
     gap: 18px;
     margin-bottom: 28px;
 
+    @include msm-screen {
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
     li {
       display: grid;
       grid-template-columns: 40px minmax(0, 1fr) auto;
       align-items: center;
       gap: 14px;
+
+      @include msm-screen {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 8px 10px;
+      }
     }
   }
 
@@ -118,6 +193,12 @@
     color: hsl(var(--base));
     background: hsl(var(--base) / 0.1);
     font-size: 16px;
+
+    @include msm-screen {
+      width: 32px;
+      height: 32px;
+      font-size: 14px;
+    }
   }
 
   &__label,
@@ -133,8 +214,14 @@
 
   &__value {
     text-align: right;
-  }
+    white-space: nowrap;
 
- 
+    @include msm-screen {
+      grid-column: 2;
+      text-align: left;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+  }
 }
 /* ======================  Feature-plan Section End  ======================*/
